@@ -1,0 +1,84 @@
+#form,
+.inputField,
+.uploadField .fileInput{
+    display: flex;
+}
+
+.inputField{
+    flex-direction: column;
+}
+
+.inputField{
+    gap: 16px;
+}
+
+
+.halfCont{
+    width: calc(50% - 15px);
+}
+
+.fullCont{
+    width: 100%;
+}
+
+.formContainer{
+width: 100%;
+padding: 24px;
+    background-color: white;
+    border: solid var(--blue) 1px;
+box-shadow: 0 1px 28px 0 rgba(26, 49, 92, 0.25);
+
+}
+
+#form{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 30px;
+}
+
+#form input,#form textarea,.uploadField{
+    padding: 12px;
+    border: solid #E8E8E8 1px;
+    background-color: #F8FAFF;
+}
+
+#form textarea{
+    height: 155px;
+    resize: none;
+}
+
+.uploadField .fileInput{
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+::placeholder,
+.uploadField .fileInput p{
+    color: #B4B4B4;
+    font-size: 14px;
+    line-height: 22px;
+    opacity: 1;
+}
+
+.uploadField .fileInput{
+    cursor: pointer;
+}
+
+#form button[type=submit]{
+    font-size: 16px;
+    min-width: 145px;
+    justify-content: center;
+}
+
+/* responsive  */
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+    
+    .halfCont{
+    width: 100%;
+}
+
+}

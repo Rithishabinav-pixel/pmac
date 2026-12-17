@@ -1,0 +1,433 @@
+.strengthen_section .container .cards,
+.strengthen_section .container .cards .card,
+.strengthen_section .container .cards .detail,
+.partnerSection .slide .content,
+.partnerSection .slide,
+.manufactureSection .cards .card,
+.manufactureSection .cards,
+.manufactureSection .cards .card .content,
+.industriesSwiper .slide a,
+.contribution_section .container .cards,
+.manufacturing_section .container .accordionConatiner .accordionItem,
+.manufacturing_section .container .accordionConatiner,
+.manufacturing_section .container .image,
+.manufacturing_section .container,
+.build_section .container .cards,
+.build_section .container .cards .card{
+display: flex;
+}
+
+.strengthen_section .container .cards .card,
+.strengthen_section .container .cards .detail,
+.partnerSection .slide .content,
+.partnerSection .slide,
+.manufactureSection .cards .card,
+.manufactureSection .cards .card .content,
+.industriesSwiper .slide a,
+.manufacturing_section .container .accordionConatiner .accordionItem,
+.manufacturing_section .container .accordionConatiner,
+.build_section .container .cards .card{
+    flex-direction: column;
+}
+
+.strengthen_section .container .cards,
+.manufactureSection .cards,
+.build_section .container .cards{
+    gap: 30px;
+}
+
+.build_section .container .cards .card{
+    width: calc(16.66% - 25px);
+    gap: 24px;
+}
+
+.build_section .container .cards .card h3{
+    font-size: 32px;
+    line-height: 40px;
+}
+
+.build_section .container .globeImg{
+    width: 100%;
+    max-width: 1074px;
+    margin: auto;
+}
+
+
+.strengthen_section .container .top_heading,
+.partnerSection .container .top_heading,
+.contribution_section .container .top_heading,
+.build_section .container .top_heading{
+    max-width: 1000px;
+}
+
+
+.manufactureSection .container .top_heading{
+    max-width: 1260px;
+}
+
+.manufacturing_section .container{
+    justify-content: space-between;
+}
+
+.manufacturing_section .container{
+    align-items: flex-start;
+}
+
+.manufacturing_section .container .image img{
+    width: 100%;
+}
+
+
+.manufacturing_section .container .content{
+    width: 50%;
+}
+
+.manufacturing_section .container .image{
+    width: 42%;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem{
+    padding: 24px;
+    cursor: pointer;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem,
+.manufacturing_section .container .accordionConatiner .accordionItem h3{
+    position: relative;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem .text{
+    max-height: 0;
+    overflow: hidden;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.active .text{
+    max-height: 1000px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem .text p{
+    padding-top: 8px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem h3{
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem::before,
+.manufacturing_section .container .accordionConatiner .accordionItem h3::before{
+  position: absolute;
+    content: '';
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem h3::before{
+    width: 24px;
+    height: auto;
+    aspect-ratio:  1 / 1;
+    background-image: url(/assets/images/acc-arrow.svg);
+    right: 0;
+    background-size: cover;
+    transform: rotate(180deg);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.white h3::before{
+    filter: invert(1) brightness(100);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.active h3::before{
+    transform: rotate(0deg);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem .text,
+.manufacturing_section .container .accordionConatiner .accordionItem h3::before{
+    transition: 0.3s all;
+
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem::before{
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    width: 2px;
+    height: 50%;
+    background-color: var(--blue);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.white::before{
+    background-color: white;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem:not(:last-child){
+    border-bottom: solid #1A315C66 1px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.white:not(:last-child){
+    border-color:rgba(255, 255, 255, 0.4);
+}
+
+.contribution_section .container .cards{
+    align-items: flex-start;
+}
+
+.contribution_section .container .cards .card{
+    width: 25%;
+}
+
+.contribution_section .container .cards .card:nth-child(even){
+    margin-top: 130px;
+}
+
+
+
+.manufactureSection .cards .card{
+    background-color: white;
+    justify-content: space-between;
+     height: auto;
+    overflow: hidden;
+   
+}
+
+.manufactureSection .cards .card,
+.strengthen_section .container .cards .card{
+    width: calc(33.33% - 22.5px);
+}
+
+
+.manufactureSection .cards .card h3{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.manufactureSection .cards .card h3{
+    color: var(--blue);
+}
+
+.manufactureSection .cards .card .content{
+    padding: 24px;
+}
+
+.manufactureSection .cards .card .image{
+    position: relative;
+}
+
+.manufactureSection .cards .card .image::before{
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 0.8;
+    content: '';
+    background-color: white;
+}
+
+.manufactureSection .cards .card .image img{
+    width: 100%;
+}
+
+.manufactureSection .cards .card.first .image::before{
+        clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+
+}
+
+.manufactureSection .cards .card.first .image::before,
+.manufactureSection .cards .card.third .image::before{
+    top: 0px;
+
+}
+
+
+.manufactureSection .cards .card.second .image::before{
+        clip-path: polygon(0% 100%, 100% 0%, 100% 100%);
+        bottom: 0px;
+
+}
+
+.manufactureSection .cards .card.third .image::before{
+        clip-path: polygon(0% 0%, 100% 0%, 0% 100%);
+
+}
+
+.manufactureSection .cards .card.second,
+.manufactureSection .cards .card.third{
+    flex-direction: column-reverse;
+}
+
+
+.manufactureSection .cards .card.third h3{
+order: 1;
+padding: 24px 24px 0 24px;
+margin-bottom: -50px;
+position: relative;
+z-index: 2;
+width: 80%;
+}
+
+.manufactureSection .cards .card .content{
+    gap: 16px;
+}
+
+.partnerSection .slide{
+ height: auto;
+    overflow: hidden;
+}
+
+.partnerSection .slide .content h3{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.partnerSection .slide{
+padding: 16px;
+border: solid var(--blue) 1px;
+gap: 95px;
+}
+
+.partnerSection .slide .content{
+    margin-top: auto;
+}
+
+.partnerSection .slide .content{
+    gap: 16px;
+}
+
+.strengthen_section .container .cards .card{
+    background-color: white;
+    padding: 24px;
+    gap: 24px;
+}
+
+.strengthen_section .container .cards .card h3{
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.strengthen_section .container .cards .card .icon{
+    width: 100px;
+}
+
+.strengthen_section .container .cards .card .detail{
+    gap: 8px;
+}
+
+.strengthen_section .container .cards .card .detail h4{
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.strengthen_section .container .cards .card .download{
+    margin-top: auto;
+}
+
+
+/* responsive  */
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+    .strengthen_section .container .cards .card{
+    padding: 20px;
+    gap: 16px;
+}
+
+  .strengthen_section .container .cards .card .icon{
+    width: 80px;
+  }
+
+    .strengthen_section .container .top_heading,
+.partnerSection .container .top_heading,
+.contribution_section .container .top_heading,
+.build_section .container .top_heading,
+.manufactureSection .container .top_heading{
+    max-width: 600px;
+}
+
+.strengthen_section .container .cards,
+.manufactureSection .cards,
+.build_section .container .cards{
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.build_section .container .cards .card{
+    width: calc(33.33% - 13.33px);
+    gap: 10px;
+}
+
+.manufactureSection .cards .card,
+.strengthen_section .container .cards .card{
+    width: calc(50% - 10px);
+}
+
+  .manufacturing_section .container .accordionConatiner .accordionItem h3,
+.strengthen_section .container .cards .card h3,
+ .manufactureSection .cards .card h3{
+    font-size: 20px;
+    line-height: 28px;
+ }
+
+.build_section .container .cards .card h3,
+.partnerSection .slide .content h3
+    {
+    font-size: 18px;
+    line-height: 26px;
+}
+
+    .manufactureSection .cards .card.third h3{
+padding: 20px 20px 0 20px;
+}
+
+
+    .manufactureSection .cards .card .content{
+    padding: 20px;
+}
+
+
+    .manufacturing_section .container .accordionConatiner .accordionItem{
+    padding:20px;
+}
+    
+.manufacturing_section .container{
+        gap: 30px;
+     }
+
+ .manufacturing_section .container .image,
+     .manufacturing_section .container .content{
+    width: 100%;
+}
+
+ .manufacturing_section .container .content{
+    max-width: 100%;
+ }
+
+.manufacturing_section .container{
+        flex-direction: column;
+    }
+    
+
+}
+
+/* mobile  */
+
+@media screen and (max-width:767) {
+
+    .contribution_section .container .cards .card:nth-child(even){
+    margin-top: 40px;
+}
+
+
+    .build_section .container .cards .card{
+    width: calc(50% - 10px);
+    gap: 10px;
+}
+
+.manufactureSection .cards .card,
+.strengthen_section .container .cards .card{
+    width: 100%;
+}
+
+       .manufacturing_section .container .accordionConatiner .accordionItem h3{
+    font-size: 18px;
+    line-height: 26px;
+}
+}

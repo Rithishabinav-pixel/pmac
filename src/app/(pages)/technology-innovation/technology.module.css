@@ -1,0 +1,201 @@
+
+.business_section .container,
+.manufacturing_section .container .accordionConatiner .accordionItem,
+.manufacturing_section .container .accordionConatiner,
+.manufacturing_section .container .image,
+.manufacturing_section .container{
+    display: flex;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem,
+.manufacturing_section .container .accordionConatiner{
+    flex-direction: column;
+}
+
+.manufacturing_section .container{
+    justify-content: space-between;
+}
+
+.manufacturing_section .container{
+    align-items: flex-start;
+}
+
+.business_section .container{
+    align-items: center;
+}
+
+.manufacturing_section .container .image img{
+    width: 100%;
+}
+
+.manufacturing_section .container .content{
+    width: 50%;
+}
+
+.manufacturing_section .container .image{
+    width: 42%;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem{
+    padding: 24px;
+    cursor: pointer;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem,
+.manufacturing_section .container .accordionConatiner .accordionItem h3{
+    position: relative;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem .text{
+    max-height: 0;
+    overflow: hidden;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.active .text{
+    max-height: 1000px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem .text p{
+    padding-top: 8px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem h3{
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem::before,
+.manufacturing_section .container .accordionConatiner .accordionItem h3::before{
+  position: absolute;
+    content: '';
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem h3::before{
+    width: 24px;
+    height: auto;
+    aspect-ratio:  1 / 1;
+    background-image: url(/assets/images/acc-arrow.svg);
+    right: 0;
+    background-size: cover;
+    transform: rotate(180deg);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem.active h3::before{
+    transform: rotate(0deg);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem .text,
+.manufacturing_section .container .accordionConatiner .accordionItem h3::before{
+    transition: 0.3s all;
+
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem::before{
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    width: 2px;
+    height: 50%;
+    background-color: var(--blue);
+}
+
+.manufacturing_section .container .accordionConatiner .accordionItem:not(:last-child){
+    border-bottom: solid #1A315C66 1px;
+}
+
+.business_section .container .image img,
+.business_section .container .image{
+    position: relative;
+}
+
+
+.business_section .container .image img{
+    width: 100%;
+}
+
+.business_section .container .image img:not(.light){
+    z-index: 2;
+   
+}
+
+
+
+.business_section .container .image img.light{
+    position: absolute;
+    z-index: 1;
+     animation: light 3s infinite alternate linear;
+    transform-origin: bottom center;
+    left: 0;
+    bottom: 0;
+}
+
+@keyframes light {
+    to{
+        transform: rotateX(45deg) scale(1.1);
+        opacity: 0.5;
+    }
+}
+
+.business_section{
+    padding-bottom: 0;
+}
+
+.business_section .container .image,
+.business_section .container .content{
+    width: 50%;
+}
+
+
+.business_section .container .image img{
+    width: 100%;
+}
+
+/* responsive  */
+
+/* tablet */
+@media screen and (max-width:1200px) {
+
+    .manufacturing_section .container .accordionConatiner .accordionItem h3{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+    .manufacturing_section .container .accordionConatiner .accordionItem{
+    padding:20px;
+}
+
+    .business_section .container  {
+        align-items: flex-start;
+     }
+
+     .business_section .container ,
+     .manufacturing_section .container{
+        gap: 30px;
+     }
+
+ .manufacturing_section .container .image,
+     .manufacturing_section .container .content,
+     .business_section .container .content,
+     .business_section .container .image{
+    width: 100%;
+}
+
+ .manufacturing_section .container .content{
+    max-width: 100%;
+ }
+
+.manufacturing_section .container,
+  .business_section .container{
+        flex-direction: column;
+    }
+    
+}
+
+/* mobile  */
+
+@media screen and (max-width:767) {
+       .manufacturing_section .container .accordionConatiner .accordionItem h3{
+    font-size: 18px;
+    line-height: 26px;
+}
+}

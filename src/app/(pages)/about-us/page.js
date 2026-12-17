@@ -102,6 +102,7 @@ const certificates = [
 
 export default function page() {
 
+
     const [mobile,setMobile] = useState(false);
 
      useEffect(()=>{
@@ -217,7 +218,7 @@ Of Time.</h2>
 
 
   {/* experience  */}
-  <section className={`common_section black_bg ${style.experience_section}`}>
+  <section className={`common_section_inner black_bg ${style.experience_section}`}>
     <div className={`container section_container ${style.container}`}>
       <div className={`top_heading center ${style.top_heading}`}>
         <h2 className='common_heading white'>Built On More Than Experience</h2>

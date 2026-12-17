@@ -1,0 +1,224 @@
+.heroSection .container .top_heading.content{
+    max-width: 550px;
+}
+
+.model_section .container  .arcContainer .card,
+.model_section .container  .arcContainer,
+.about_section .container .content .specifications .card,
+.about_section .container .content .specifications,
+.about_section .container,
+.about_section .container .content{
+    display: flex;
+}
+
+.model_section .container  .arcContainer,
+.model_section .container  .arcContainer .card,
+.about_section .container .content .specifications .card,
+.about_section .container .content{
+    flex-direction: column;
+}
+
+.about_section .container{
+    gap: 30px;
+}
+
+.about_section .container{
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.about_section .container .content,
+.about_section .container .image{
+    width: 50%;
+}
+
+.about_section .container .image{
+  max-width: 520px;
+}
+
+.about_section .container .image img{
+    width: 100%;
+}
+
+.about_section .container .content{
+    gap: 16px;
+}
+
+
+.about_section .container .content .specifications{
+    gap: 16px 75px ;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 400px;
+}
+
+.about_section .container .content .specifications .card{
+    width: calc(50% - 37.5px);
+    gap: 24px;
+}
+
+.model_section .container  .arcContainer .card h3,
+.about_section .container .content .specifications .card h4{
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.model_section .container .top_heading{
+    max-width: 950px;
+}
+
+.model_section .container  .arcContainer{
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    gap: 30px;
+}
+
+.model_section .container  .arcContainer img.arc{
+    width: 772px;
+}
+
+.model_section .container  .arcContainer .card{
+    width: 280px;
+    gap: 12px;
+}
+
+.model_section .container  .arcContainer .card:not(:first-child){
+    position: absolute;
+    align-items: flex-start;
+text-align: left;
+}
+
+.model_section .container  .arcContainer .card:nth-child(1){
+align-items: center;
+text-align: center;
+width: 350px;
+}
+
+.model_section .container  .arcContainer .card:nth-child(2),
+.model_section .container  .arcContainer .card:nth-child(4){
+align-items: flex-start;
+text-align: left;
+}
+
+.model_section .container  .arcContainer .card:nth-child(2),
+.model_section .container  .arcContainer .card:nth-child(3){
+    transform: translateY(-50%);
+}
+
+
+.model_section .container  .arcContainer .card:nth-child(2){
+    left: 5%;
+}
+
+.model_section .container  .arcContainer .card:nth-child(4){
+    left: 0%;
+    bottom: 5%;
+}
+
+.model_section .container  .arcContainer .card:nth-child(3){
+    right :5%;
+}
+
+.model_section .container  .arcContainer .card:nth-child(5){
+    right: -1%;
+    bottom: 10%;
+    padding-left: 2%;
+}
+
+/* responsive  */
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+     .model_section:global(.common_section_inner.no_padding_bottom){
+        padding-bottom: 50px;
+     }
+
+     .model_section .container .arcContainer{
+        flex-wrap: wrap;
+        flex-direction: row;
+        gap: 30px 20px;
+       justify-content: flex-start;
+     }
+
+    .model_section .container  .arcContainer .card:nth-child(n){
+        position: static;
+        transform: none;
+        width: calc(50% - 10px);
+         text-align: left;
+        align-items: flex-start;
+    }
+
+      .model_section .container  .arcContainer .card .icon{
+        width: 60px;
+        height: 60px;
+        background-color: white;
+        border-radius: 40px;
+        display: grid;
+        place-items: center;
+      }
+
+      .model_section .container  .arcContainer .card .icon img{
+        width: 36px;
+      }
+    
+    .about_section .container{
+    flex-direction: column;
+}
+
+.about_section .container .image,
+.about_section .container .content{
+    width: 100%;
+}
+
+.about_section .container .content .specifications{
+    gap: 20px 30px ;
+    max-width: 100%;
+}
+
+.about_section .container .content .specifications .card{
+    width: calc(25% - 22.5px);
+    gap: 16px;
+}
+
+.about_section .container .content h3{
+    margin: 4px 0;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+}
+
+
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+
+    .model_section .container  .arcContainer .card h3,
+.about_section .container .content .specifications .card h4{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+      .model_section .container .arcContainer{
+        gap: 30px;
+     }
+
+    .model_section .container  .arcContainer .card:nth-child(n){
+        width: 100%;
+    }
+    
+    .about_section .container .content .specifications{
+    gap: 20px ;
+}
+
+.about_section .container .content .specifications .card{
+    width: calc(50% - 10px);
+}
+
+
+}

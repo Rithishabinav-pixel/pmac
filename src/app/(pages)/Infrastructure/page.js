@@ -16,91 +16,91 @@ import 'swiper/css/pagination';
 
 const stats = [
     {
-        title:"50+ Years",
-        text:"Engineering & Manufacturing Expertise"
+        title: "50+ Years",
+        text: "Engineering & Manufacturing Expertise"
     },
-     {
-        title:"1 Lakh Sq. Ft.",
-        text:"Integrated Manufacturing Facility"
+    {
+        title: "1 Lakh Sq. Ft.",
+        text: "Integrated Manufacturing Facility"
     },
-     {
-        title:"100+",
-        text:"Advanced CNC & Production Equipment"
+    {
+        title: "100+",
+        text: "Advanced CNC & Production Equipment"
     },
-     {
-        title:"10+",
-        text:"Integrated Manufacturing Capabilities"
+    {
+        title: "10+",
+        text: "Integrated Manufacturing Capabilities"
     },
-
-]
+];
 
 const EngineerData = [
-  {
-    icon:"/assets/images/e1.svg",
-    title:"Advanced Infrastructure",
-    content:"Manufacturing facilities designed to support diverse machining and production requirements."
-  },
-  {
-    icon:"/assets/images/e2.svg",
-    title:"Precision Machinery",
-    content:"Horizontal and vertical machining, turning, boring, milling, grinding and specialised machining capabilities."
-  },
-  {
-    icon:"/assets/images/e3.svg",
-    title:"Quality & Metrology",
-    content:"Advanced CMM and metrology capabilities help maintain accuracy throughout production."
-  },
-  {
-    icon:"/assets/images/e4.svg",
-    title:"Packaging & Global Logistics",
-    content:"Supporting components beyond production through packaging and international delivery requirements."
-  },
-  {
-    icon:"/assets/images/e5.svg",
-    title:"Technology & Innovation",
-    content:"Digital technologies, including Augmented Reality, enable greater collaboration and visibility across manufacturing activities."
-  },
-]
+    {
+        icon: "/assets/images/e1.svg",
+        title: "Clean & Organised Workplace",
+        content: "A structured shop floor supports cleanliness, order and smoother movement across day-to-day manufacturing operations."
+    },
+    {
+        icon: "/assets/images/e2.svg",
+        title: "Integrated Manufacturing Spaces",
+        content: "Machining, inspection, packing, stores and supporting functions are organised across PMAC’s manufacturing facilities."
+    },
+    {
+        icon: "/assets/images/e3.svg",
+        title: "Purpose-Built Machine Shop",
+        content: "Dedicated manufacturing areas provide the infrastructure and space required for diverse machining requirements."
+    },
+    {
+        icon: "/assets/images/e4.svg",
+        title: "In-House Technical Support",
+        content: "Tooling, maintenance and supporting infrastructure help keep manufacturing operations running with greater continuity."
+    },
+    {
+        icon: "/assets/images/e5.svg",
+        title: "Controlled Inspection Areas",
+        content: "Dedicated inspection spaces support quality verification and measurement across different stages of the manufacturing journey."
+    },
+];
 
 
 const processData = [
     {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
+        icon: "/assets/images/process_icon1.svg",
+        title: "Material Receipt",
+        content: "Materials and incoming components are received and checked against defined requirements before entering production."
     },
     {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
+        icon: "/assets/images/process_icon1.svg",
+        title: "Manufacturing Preparation",
+        content: "Production requirements, tooling and processes are prepared around the component’s specifications and manufacturing needs."
     },
     {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
+        icon: "/assets/images/process_icon1.svg",
+        title: "Precision Machining",
+        content: "Advanced CNC machining transforms materials into complex components with the required accuracy, consistency and dimensional control."
     },
     {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
+        icon: "/assets/images/process_icon1.svg",
+        title: "Specialised Processes",
+        content: "Where required, additional processes such as grinding, welding, heat treatment, washing and finishing support component completion."
+    },
+     {
+        icon: "/assets/images/process_icon1.svg",
+        title: "Packing & Dispatch",
+        content: "Completed components are prepared for safe handling, packed appropriately and dispatched for delivery."
     },
     {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
+        icon: "/assets/images/process_icon1.svg",
+        title: "Documentation & Review",
+        content: "Quality records and required documentation are reviewed to support process control, traceability and customer requirements."
     },
     {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
+        icon: "/assets/images/process_icon1.svg",
+        title: "Inspection & Verification",
+        content: "Components are measured and inspected through defined quality processes to verify conformance with required specifications."
     },
-    {
-        icon:"/assets/images/process_icon1.svg",
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed"
-    },
-]
-
+    
+   
+];
 
 const ManufactureData = [
   {
@@ -211,7 +211,7 @@ export default function page() {
 
      const [mobile,setMobile] = useState(false);
      const [play,setPlay] = useState(false);
-       const videoRef = useRef(null)
+      const videoRef = useRef(null);
     
          useEffect(()=>{
         
@@ -226,8 +226,6 @@ export default function page() {
             window.removeEventListener("resize",checkDevice);
           
             })
-        
-           
         
           },[])
 
@@ -254,8 +252,9 @@ export default function page() {
     <div className={`container ${style.container}`}>
      
 <div className={`content ${style.content} top_heading left ${style.top_heading}`}>
-    <h1 className='common_heading white'>Lorem ipsum dolor amet consectetur.</h1>
-    <p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+    <h1 className='common_heading white'>Built For Precision. Ready For Complexity.</h1>
+    <p className='white'>PMAC brings together advanced machining infrastructure, integrated manufacturing capabilities and quality systems across its manufacturing facilities, supporting complex components from production through final inspection.
+</p>
     <Button link='#' classname="common_btn white_btn" text="Enquire Now" />
     
 </div>
@@ -266,8 +265,9 @@ export default function page() {
    <section className={`common_section ${style.video_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={`top_heading center`}>
-            <h2 className='common_heading blue'>Lorem ipsum dolor sit amet consectetur.</h2>
-            <p>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque urna morbi ultrices erat. Sit elementum nunc sed tempor ac velit viverra faucibus vel. A et amet hendrerit morbi elit.</p>
+            <h2 className='common_heading blue'>Infrastructure Built Around Capability</h2>
+            <p>PMAC’s manufacturing infrastructure spans three plants at Vayalur, Ranipet and Irungattukottai, bringing together machining, manufacturing, inspection and supporting capabilities across its operations. Together, these facilities provide the scale, technical infrastructure and process discipline required to manufacture complex components with precision, consistency and control.
+</p>
         </div>
 
         <div className={style.videoContainer}>
@@ -321,8 +321,8 @@ export default function page() {
 <div className={`container ${style.container}`}>
   <div className={style.left}>
  <div className={`top_heading left`}>
-<h2 className='common_heading white'>Lorem ipsum dolor amet</h2>
-<p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>
+<h2 className='common_heading white'>An Environment Built For Better Manufacturing</h2>
+<p className='white'>A disciplined, organised manufacturing environment brings together people, processes and infrastructure to support precision, safety and operational efficiency.</p>
   <Button link="#" classname="common_btn white_btn" text="Explore Manufacturing"/>
   </div>
 
@@ -353,8 +353,8 @@ export default function page() {
 <section className={`${style.chain_section} black_bg`}>
     <div className={`container ${style.container}`}>
         <div className={`${style.content} top_heading left`}>
-<h2 className='common_heading white'>Lorem ipsum dolor amet</h2>
-<p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+<h2 className='common_heading white'>Discipline That Shapes Our Workplace</h2>
+<p className='white'>At PMAC, 5S helps us maintain an organised, clean and efficient workplace. From removing what is unnecessary to sustaining better practices, each step supports safer operations and a more disciplined manufacturing environment.</p>
         </div>
         <div className={style.image}>
             <Image src="/assets/images/infra-chain.svg" width={509} height={478} alt=''/>
@@ -368,8 +368,9 @@ export default function page() {
 <section className={`common_section ${style.process_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={`top_heading center`}>
-<h2 className='common_heading blue'>Lorem ipsum dolor sit</h2>
-<p>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque urna morbi ultrices erat.</p>
+<h2 className='common_heading blue'>From Material To Finished Component</h2>
+<p>From material receipt and manufacturing preparation to machining, specialised processes, inspection and final dispatch, we bring key stages together to support a connected manufacturing journey.
+</p>
         </div>
         
         <div className={style.processCards}>
@@ -399,8 +400,8 @@ export default function page() {
   <div className={`top_heading center`}>
 
   
-<h2 className='common_heading white'>Lorem ipsum dolor sit</h2>
-<p className='white'>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque urna morbi ultrices erat.</p>
+<h2 className='common_heading white'>Equipped For Precision</h2>
+<p className='white'>Our machining infrastructure combines advanced CNC systems and specialised equipment to support complex geometries, large components, dimensional accuracy and consistent production across demanding industrial applications.</p>
 
   
 
@@ -496,12 +497,12 @@ export default function page() {
 
 
 {/* business section  */}
-<section className={`common_section blue_bg ${style.business_section}`}>
+<section className={`common_section_inner blue_bg ${style.business_section}`}>
     <div className={`container ${style.container}`}>
 <div className={`top_heading left ${style.content}`}>
 <Image src="/assets/images/business_badge.png" width={73} height={87} alt=''/>
-<h2 className='common_heading white'>Lorem ipsum dolor sit amet consectetur.</h2>
-<p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>
+<h2 className='common_heading white'>Precision Backed By Measurement</h2>
+<p className='white'>Our Metrology Lab supports precision manufacturing through advanced Coordinate Measuring Machines (CMM), in-house calibration capabilities and Millipore testing. NABL accreditation further strengthens the reliability and competence of our testing and calibration processes.</p>
 </div>
 <div className={style.image}>
     <Image src="/assets/images/businessman.png" width={719} height={636} alt=''/>

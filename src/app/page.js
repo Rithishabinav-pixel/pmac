@@ -1,6 +1,6 @@
 "use client";
 
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import style from './page.module.css'
 
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -290,8 +290,15 @@ const PartnerData = [
 
 
 export default function page() {
+
+
+  
+
+
+
   return (
     <>
+
 
         <Header headerStyle="transparent" />
 
@@ -365,7 +372,7 @@ export default function page() {
 <div className={`container ${style.container}`}>
 
   <div className={style.left}>
-<h2 className='common_heading'>Precision Has Been Our Business for Generations</h2>
+<h2 className='common_heading blue'>Precision Has Been Our Business for Generations</h2>
 <Image src="/assets/images/business_img.svg" width={641} height={471} alt=''/>
   </div>
 
@@ -477,7 +484,7 @@ export default function page() {
   <div className={`top_heading center`}>
 
 
-<h2 className='common_heading'>Precision Across Industries</h2>
+<h2 className='common_heading blue'>Precision Across Industries</h2>
 <p>Engineering requirements change from one industry to another. Our manufacturing expertise is built to adapt.</p>
   <Button link="#" classname="common_btn blue_btn" text="View All Industries"/>
   </div>
@@ -641,7 +648,7 @@ export default function page() {
   <div className={`top_heading center`}>
 
 
-<h2 className='common_heading'>A Manufacturing Partner Built Around Your Requirements.</h2>
+<h2 className='common_heading blue'>A Manufacturing Partner Built Around Your Requirements.</h2>
   <Button link="#" classname="common_btn blue_btn" text="Know More"/>
   </div>
 
@@ -651,7 +658,7 @@ export default function page() {
 <div className='padding_left_only'>
 <Swiper
         modules={ [Pagination, Autoplay]}
-        spaceBetween={30}
+        spaceBetween={20}
         slidesPerView={4.9}
         pagination={{ clickable: true }}
         autoplay={{ delay: 3000, disableOnInteraction: false }}
@@ -668,10 +675,10 @@ export default function page() {
        
           992: {
             slidesPerView: 3,
-            spaceBetween: 30,
           },
           1280: {
             slidesPerView:4,
+            spaceBetween: 30,
           },
            1600: {
             slidesPerView:4.9,

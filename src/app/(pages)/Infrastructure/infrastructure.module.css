@@ -262,7 +262,7 @@ align-items: center;
 
 .process_section .container .processCards{
     flex-wrap: wrap;
-    gap: 100px 30px;
+    gap: 52px 30px;
     justify-content: center;
     position: relative;
 }
@@ -323,23 +323,18 @@ align-items: center;
 .manufactureSwiper .slide{
     background-color: white;
     justify-content: space-between;
+     height: auto;
+    overflow: hidden;
    
 }
 
-.manufactureSwiper .slide{
- height: auto;
-    overflow: hidden;
-}
 
 .manufactureSwiper .slide h3{
     font-size: 20px;
     line-height: 28px;
-}
-
-.manufactureSwiper .slide h3{
     color: var(--blue);
-}
 
+}
 .manufactureSwiper .slide .content{
     padding: 24px;
 }

@@ -9,7 +9,7 @@ import Topbar from '../Topbar/Topbar'
 const NavLinks = [
   {
     label:"About us",
-    link:"#"
+    link:"/about-us"
   },
   {
     label:"Industries",
@@ -20,7 +20,7 @@ const NavLinks = [
   },
   {
     label:"Capability",
-    link:"#",
+    link:"/capabilities",
     children:[
       { label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},
     ]
@@ -31,7 +31,7 @@ const NavLinks = [
   },
   {
     label:"Sustainability",
-    link:"#"
+    link:"/sustainability"
   },
   {
     label:"Resources",
@@ -42,7 +42,7 @@ const NavLinks = [
   },
   {
     label:"Contact us",
-    link:"#"
+    link:"/contact"
   },
 ]
 
