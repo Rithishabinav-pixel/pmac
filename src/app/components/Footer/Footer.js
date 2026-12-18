@@ -46,10 +46,10 @@ export default function Footer() {
 
     <div className={`container ${style.container} ${style.ctaContainer}`}>
     <div className={style.cta}>
-        <h2 className='common_heading white'>Let's Engineer the Right Solution.</h2>
-        <p className='white'>Share your drawing, specification or manufacturing requirement with our team and explore how PMAC can support your next project.</p>
+        <h2 className='common_heading white'>Have A Complex Component Requirement?</h2>
+        <p className='white'>Share your drawing, specification or manufacturing requirement with PMAC. Let’s explore how our engineering, machining and manufacturing capabilities can bring your requirement to production.</p>
         <div className={style.buttons}>
-         <Button link="#" classname="common_btn white_btn" text='Send Your Requirement' />
+         <Button link="#" classname="common_btn white_btn" text='Discuss Your Requirement' />
          <Button link="#" classname="common_btn white_stroked_btn" text='Contact Our Team' />
         </div>
         <div className={style.linkCta}>

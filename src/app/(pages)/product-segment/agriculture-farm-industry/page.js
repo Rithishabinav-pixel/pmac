@@ -12,7 +12,7 @@ import ProductStats from '../ProductStats';
 
 const heroContent = {
     title:"Precision That Powers Agricultural Machinery",
-    content:"Agricultural machinery depends on components that perform reliably under demanding conditions. As experienced agricultural machinery manufacturers, PMAC focuses on the precision, consistency and care needed to deliver components customers can build with confidence.",
+    content:"Agricultural equipment operates in demanding field conditions, making component accuracy and consistency essential. PMAC machines components for tractors and farm equipment, focusing on dimensional precision, dependable fit and consistent quality.",
     bgImage:"/assets/images/agriculture-farm-bg.png",
     mobileImage:"/assets/images/agriculture-farm-bg.png"
 }
@@ -92,8 +92,8 @@ export default function page() {
         <div className={`${style.container} container`}>
             <div className={style.content}>
                 <h2 className='common_heading blue'>Built For The Demands Of Farming</h2>
-                <p>From tractor components to critical farm equipment parts, we manufacture complex components with close attention to fit, form and dimensional accuracy. Our machining expertise supports agricultural equipment manufacturers with components engineered for reliable integration, from housings and transmission components to axle and hydraulic assemblies.</p>
-                <p>With component weights ranging from 25 kg to 500 kg and micron-level precision, we bring manufacturing discipline to every component we deliver. </p>
+                <p>From tractor components to critical farm equipment parts, we manufacture complex components with close attention to fit, form and dimensional accuracy. Our machining expertise supports agricultural equipment manufacturers with components engineered for reliable integration, from housings and transmission components to axle and hydraulic assemblies. </p>
+                <p>With component weights ranging from 25 kg to 500 kg and micron-level precision, we bring manufacturing discipline to every component we deliver.</p>
             <h3 className="blue">Specifications</h3>
             <ProductStats specs={specs}/>
             </div>

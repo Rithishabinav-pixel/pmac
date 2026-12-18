@@ -22,113 +22,94 @@ import MapLines from './components/MapLines';
 
 const HeroSliderData = [
   {
-    title:"Engineered for Precision. Built for Global Industry.",
-    content:"PMAC delivers precision-machined and engineered components for demanding OEM and industrial applications, combining advanced manufacturing, engineering expertise and globally aligned quality standards.",
+    title:"Precision That Simplifies Complexity. From India. Built For The World.",
+    content:"With five decades of engineering experience, PMAC combines advanced manufacturing, precision machining and quality control to deliver complex components for OEMs and industrial customers worldwide.",
     links:[
       {label:"Explore Our Capabilities",link:"#"},
       {label:"Discuss Your Requirement",link:"#"},
     ]
   },
-  {
-    title:"Engineered for Precision. Built for Global Industry.",
-    content:"PMAC delivers precision-machined and engineered components for demanding OEM and industrial applications, combining advanced manufacturing, engineering expertise and globally aligned quality standards.",
-    links:[
-      {label:"Explore Our Capabilities",link:"#"},
-      {label:"Discuss Your Requirement",link:"#"},
-    ]
-  },
-  {
-    title:"Engineered for Precision. Built for Global Industry.",
-    content:"PMAC delivers precision-machined and engineered components for demanding OEM and industrial applications, combining advanced manufacturing, engineering expertise and globally aligned quality standards.",
-    links:[
-      {label:"Explore Our Capabilities",link:"#"},
-      {label:"Discuss Your Requirement",link:"#"},
-    ]
-  },
+  // {
+  //   title:"Engineered for Precision. Built for Global Industry.",
+  //   content:"PMAC delivers precision-machined and engineered components for demanding OEM and industrial applications, combining advanced manufacturing, engineering expertise and globally aligned quality standards.",
+  //   links:[
+  //     {label:"Explore Our Capabilities",link:"#"},
+  //     {label:"Discuss Your Requirement",link:"#"},
+  //   ]
+  // },
+  // {
+  //   title:"Engineered for Precision. Built for Global Industry.",
+  //   content:"PMAC delivers precision-machined and engineered components for demanding OEM and industrial applications, combining advanced manufacturing, engineering expertise and globally aligned quality standards.",
+  //   links:[
+  //     {label:"Explore Our Capabilities",link:"#"},
+  //     {label:"Discuss Your Requirement",link:"#"},
+  //   ]
+  // },
 ]
 
 
 const Stats=[
   {
-    text:"Since",
-    count:1974,
+    text:"",
+    count:50,
+    increment:true,
+    content:"Engineering & Manufacturing Experience."
+  },
+  {
+    text:"2.5 L Sq. Ft.", 
     increment:false,
-    content:"Decades of engineering and manufacturing expertise."
+    content:"Serving diverse industrial applications."
+  },
+  {
+    text:"",
+    count:100,
+    increment:true,
+    content:"Advanced CNC & Production Equipment."
   },
   {
     text:"",
     count:10,
     increment:true,
-    content:"Serving diverse industrial applications."
-  },
-  {
-    text:"",
-    count:1000,
-    increment:true,
-    content:"Modern machining, inspection and production capabilities."
-  },
-  {
-    text:"",
-    count:1000,
-    increment:true,
-    content:"Modern machining, inspection and production capabilities."
-  },
-  {
-    text:"",
-    count:1000,
-    increment:true,
-    content:"Modern machining, inspection and production capabilities."
-  },
+    content:"Industries Served."
+  }, 
 ]
 
 const ManufactureData = [
   {
  title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+ content:"From drawing interpretation and DFM to process planning and product development, we help translate complex requirements into practical, manufacturable solutions.",
  link:"#",
  image:"/assets/images/man1.png"
   },
     {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+ title:"Precision Machining",
+ content:"Advanced CNC machining capabilities enable us to produce complex and large engineering components with dimensional accuracy, consistency and repeatability.",
  link:"#",
  image:"/assets/images/man2.png"
   },
     {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+ title:"Casting & Machined Castings",
+ content:"Our machining expertise helps transform cast components into finished precision components, supporting demanding applications where accuracy, strength and reliability matter.",
  link:"#",
  image:"/assets/images/man3.png"
   },
     {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+ title:"Specialised Processes",
+ content:"Grinding, honing, washing, specialised machining and other value-added processes help us address the additional requirements needed to bring components closer to completion.",
  link:"#",
  image:"/assets/images/man4.png"
   },
     {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+ title:"Quality & Metrology",
+ content:"Advanced inspection and metrology capabilities help verify dimensional accuracy, maintain process control and deliver precision components that meet defined specifications.",
  link:"#",
  image:"/assets/images/man1.png"
   },
     {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
+ title:"Materials Expertise",
+ content:"Our experience across cast iron, ductile iron, steel, aluminium and other applicable alloys helps us adapt manufacturing approaches to diverse component requirements.",
  link:"#",
  image:"/assets/images/man2.png"
-  },
-    {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
- link:"#",
- image:"/assets/images/man3.png"
-  },
-    {
- title:"Engineering & Product Development",
- content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris",
- link:"#",
- image:"/assets/images/man4.png"
   },
 
 ]
@@ -236,55 +217,55 @@ const ClientsData = [
 const PartnerData = [
   {
     icon:"/assets/images/partner.svg",
-    title:"Proven Engineering Expertise",
-    content:"Decades of experience solving demanding machining requirements."
+    title:"Experience That Understands Complexity",
+    content:"More than five decades of hands-on engineering experience help us approach intricate and large component requirements with practical manufacturing understanding."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"End-to-End Capability",
-    content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
+    title:"One Connected Manufacturing Journey",
+    content:"From understanding the requirement and material preparation to machining, inspection and final delivery, we support the component through an integrated process."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Advanced Technology",
-    content:"Modern machinery and digital technologies supporting accuracy and efficiency."
+    title:"Capability That Keeps Evolving",
+    content:"We continually invest in advanced machinery, inspection systems and manufacturing capabilities to keep pace with increasingly complex customer requirements."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Quality-Driven Manufacturing",
-    content:"Defined systems and inspection processes focused on consistency."
+    title:"Precision You Can Verify",
+    content:"Structured processes, quality controls and inspection systems help maintain dimensional accuracy, consistency and reliable outcomes throughout manufacturing."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Diverse Industry Experience",
-    content:"Manufacturing knowledge across multiple industrial applications."
+    title:"Built Around Your Requirements",
+    content:"Every component presents a different challenge. Our engineering and manufacturing approach adapts to the geometry, scale, material and precision required for the application."
   },
     
-   {
-    icon:"/assets/images/partner.svg",
-    title:"Proven Engineering Expertise",
-    content:"Decades of experience solving demanding machining requirements."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"End-to-End Capability",
-    content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Advanced Technology",
-    content:"Modern machinery and digital technologies supporting accuracy and efficiency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Quality-Driven Manufacturing",
-    content:"Defined systems and inspection processes focused on consistency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Diverse Industry Experience",
-    content:"Manufacturing knowledge across multiple industrial applications."
-  },
+  //  {
+  //   icon:"/assets/images/partner.svg",
+  //   title:"Proven Engineering Expertise",
+  //   content:"Decades of experience solving demanding machining requirements."
+  // },
+  //   {
+  //   icon:"/assets/images/partner.svg",
+  //   title:"End-to-End Capability",
+  //   content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
+  // },
+  //   {
+  //   icon:"/assets/images/partner.svg",
+  //   title:"Advanced Technology",
+  //   content:"Modern machinery and digital technologies supporting accuracy and efficiency."
+  // },
+  //   {
+  //   icon:"/assets/images/partner.svg",
+  //   title:"Quality-Driven Manufacturing",
+  //   content:"Defined systems and inspection processes focused on consistency."
+  // },
+  //   {
+  //   icon:"/assets/images/partner.svg",
+  //   title:"Diverse Industry Experience",
+  //   content:"Manufacturing knowledge across multiple industrial applications."
+  // },
     
 ]
 
@@ -372,15 +353,16 @@ export default function page() {
 <div className={`container ${style.container}`}>
 
   <div className={style.left}>
-<h2 className='common_heading blue'>Precision Has Been Our Business for Generations</h2>
+<h2 className='common_heading blue'>Precision Has Been Our Business For Generations</h2>
 <Image src="/assets/images/business_img.svg" width={641} height={471} alt=''/>
   </div>
 
    <div className={style.right}>
 <Image src="/assets/images/business-group.svg" width={641} height={471} alt=''/>
 <div className={style.content}>
-  <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
-  <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. </p>
+  <p>Since 1974, PMAC has evolved from a modest machining workshop into a precision manufacturing enterprise built around complex engineering requirements. With over five decades of experience, we combine engineering expertise, advanced manufacturing capabilities and quality-focused processes to deliver precision components across diverse industries. </p>
+  <p>From understanding the initial requirement to machining, inspection and final delivery, we bring an end-to-end approach that helps customers simplify complexity and build with confidence.
+ </p>
   <Button link="#" classname="common_btn blue_btn" text="Discover PMAC"/>
 </div>
   </div>
@@ -398,7 +380,7 @@ export default function page() {
   <div className={`top_heading`}>
 
     <div className='left'>
-<h2 className='common_heading white'>Engineering Ideas Into Manufacturable Solutions</h2>
+<h2 className='common_heading white'>Making Complex Designs Production-Ready</h2>
 
     </div>
 
@@ -484,8 +466,8 @@ export default function page() {
   <div className={`top_heading center`}>
 
 
-<h2 className='common_heading blue'>Precision Across Industries</h2>
-<p>Engineering requirements change from one industry to another. Our manufacturing expertise is built to adapt.</p>
+<h2 className='common_heading blue'>Built Around Every Industry’s Demands</h2>
+<p>From agriculture to power generation, we adapt our precision manufacturing expertise to diverse industrial requirements.</p>
   <Button link="#" classname="common_btn blue_btn" text="View All Industries"/>
   </div>
 
@@ -574,7 +556,7 @@ export default function page() {
   <div className={style.left}>
  <div className={`top_heading left`}>
 <h2 className='common_heading white'>Where Engineering Meets Execution</h2>
-<p className='white'>Our manufacturing ecosystem combines modern infrastructure, precision machinery, process expertise and inspection capabilities to deliver consistency from one component to the next.</p>
+<p className='white'>Our manufacturing ecosystem brings together modern infrastructure, precision machinery, specialised processes and quality control to take complex component requirements from production through inspection and delivery.</p>
   <Button link="#" classname="common_btn white_btn" text="Explore Manufacturing"/>
   </div>
 
@@ -607,8 +589,8 @@ export default function page() {
 <div className={`container ${style.container}`}>
   <div className={`top_heading`}>
     <div className={`left ${style.left}`}>
-<h2 className='common_heading white'>Trusted by Industry Leaders</h2>
-<p className='white'>Our long-standing relationships with leading businesses are built on consistent quality, engineering expertise and dependable manufacturing support.</p>
+<h2 className='common_heading white'>Partnerships That Strengthen What We Build</h2>
+<p className='white'>Our long-standing relationships with customers and industry partners are built on trust, consistent quality and engineering expertise. Together, these partnerships help us understand evolving requirements and deliver dependable manufacturing solutions.</p>
     </div>
   </div>
 </div>
@@ -648,7 +630,8 @@ export default function page() {
   <div className={`top_heading center`}>
 
 
-<h2 className='common_heading blue'>A Manufacturing Partner Built Around Your Requirements.</h2>
+<h2 className='common_heading blue'>More Than Precision. A Complete Approach.</h2>
+<p>Complex components need more than machining capability. They need engineering understanding, manufacturing depth, quality control and the ability to stay with the requirement from its first stage to the finished component. That is where PMAC brings its experience, capabilities and evolving technology together.</p>
   <Button link="#" classname="common_btn blue_btn" text="Know More"/>
   </div>
 
@@ -713,8 +696,8 @@ export default function page() {
 <section className={`common_section_inner blue_bg ${style.trustedSection}`}>
   <div className={`container ${style.container}`}>
     <div className={style.left}>
-      <h2 className='common_heading white'>Precision <br className='desktop_break'/>Made in India. Trusted Beyond Borders.</h2>
-      <p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
+      <h2 className='common_heading white'>Precision That Travels Beyond Borders.</h2>
+      <p className='white'>From India to global markets, PMAC supports OEMs and industrial customers with precision-engineered components built around demanding application requirements. Our international reach is shaped by engineering expertise, consistent manufacturing quality and dependable delivery. As precision components manufacturers, we work to build lasting customer relationships through every stage, from understanding requirements to producing and delivering components with the accuracy, consistency and care expected by global industries.</p>
         <Button link="#" classname="common_btn white_btn" text="Explore PRECIMAC"/>
 
     </div>

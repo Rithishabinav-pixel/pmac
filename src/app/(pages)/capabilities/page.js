@@ -118,82 +118,62 @@ const valueCards = [
 const partnerData = [
   {
     icon:"/assets/images/partner.svg",
-    title:"Proven Engineering Expertise",
-    content:"Decades of experience solving demanding machining requirements."
+    title:"Grinding",
+    content:"Supporting requirements where finishing accuracy and surface quality are critical."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"End-to-End Capability",
-    content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
+    title:"Honing",
+    content:"Enhancing precision and surface characteristics for specific applications."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Advanced Technology",
-    content:"Modern machinery and digital technologies supporting accuracy and efficiency."
+    title:"Special-purpose Machines",
+    content:"Additional machining solutions developed around specific component requirements."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Quality-Driven Manufacturing",
-    content:"Defined systems and inspection processes focused on consistency."
+    title:"Washing",
+    content:"Supporting component cleanliness and readiness before delivery or further processing."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Diverse Industry Experience",
-    content:"Manufacturing knowledge across multiple industrial applications."
+    title:"Surface Finishing & Treatment",
+    content:"Supporting additional component requirements where applicable."
   },
     
    {
     icon:"/assets/images/partner.svg",
-    title:"Proven Engineering Expertise",
-    content:"Decades of experience solving demanding machining requirements."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"End-to-End Capability",
-    content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Advanced Technology",
-    content:"Modern machinery and digital technologies supporting accuracy and efficiency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Quality-Driven Manufacturing",
-    content:"Defined systems and inspection processes focused on consistency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Diverse Industry Experience",
-    content:"Manufacturing knowledge across multiple industrial applications."
-  },
+    title:"Assembly & Value Addition",
+    content:"Providing additional manufacturing support based on customer requirements."
+  }, 
     
 ]
 
 const qualityData = [
     {
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum."
+        title:"CMM Inspection",
+        content:"High-accuracy dimensional measurement and verification of critical components."
     },
     {
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum."
+        title:"Dimensional Inspection",
+        content:"Ensuring manufactured components meet defined specifications and requirements."
     },
     {
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum."
+        title:"Precision Measurement",
+        content:"Applying advanced measurement systems to maintain manufacturing accuracy."
     },
     {
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum."
+        title:"In-Process Inspection",
+        content:"Monitoring quality during production to maintain process control."
     },
     {
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum."
+        title:"Final Inspection",
+        content:"Validating finished components before delivery."
     },
     {
-        title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum."
+        title:"Quality Documentation",
+        content:"Maintaining records and traceability to support customer confidence."
     },
 ]
 
@@ -213,37 +193,13 @@ const ManufactureData = [
   },
   {
  title:"Steel",
- content:"Machining expertise for robust industrial components requiring strength and durability.",
+ content:"Precision manufacturing solutions for demanding industrial applications.",
  link:"#",
  image:"/assets/images/steel.png"
   },
   {
  title:"Aluminiumn",
- content:"Supporting components where enhanced strength and reliability are required.",
- link:"#",
- image:"/assets/images/aluminium.png"
-  },
-  {
- title:"Cast Iron",
- content:"Machining expertise for robust industrial components requiring strength and durability.",
- link:"#",
- image:"/assets/images/cast-iron.png"
-  },
-  {
- title:"Ductile Iron",
- content:"Supporting components where enhanced strength and reliability are required.",
- link:"#",
- image:"/assets/images/ductile-iron.png"
-  },
-  {
- title:"Steel",
- content:"Machining expertise for robust industrial components requiring strength and durability.",
- link:"#",
- image:"/assets/images/steel.png"
-  },
-  {
- title:"Aluminiumn",
- content:"Supporting components where enhanced strength and reliability are required.",
+ content:"Lightweight component machining solutions, where applicable.",
  link:"#",
  image:"/assets/images/aluminium.png"
   },   
@@ -285,7 +241,7 @@ export default function page() {
      
 <div className={`content top_heading left ${style.content} ${style.top_heading}`}>
     <h1 className='common_heading white'>Engineering Capabilities Built For Precision Manufacturing</h1>
-    <p className='white'>PMAC brings together engineering expertise, precision machining capabilities and quality-driven processes to manufacture critical components for demanding industries. Our capabilities are designed around understanding customer requirements, optimising manufacturing processes and delivering consistent precision at scale.</p>
+    <p className='white'>PMAC brings together engineering expertise, precision machining capabilities and quality-driven processes to deliver precision engineering components for demanding industrial applications. Our capabilities are designed around understanding customer requirements, optimising manufacturing processes and delivering consistent precision at scale.</p>
     <Button link='#' classname="common_btn white_btn" text="Enquire Now" />
 </div>
     </div>
@@ -296,11 +252,9 @@ export default function page() {
   <section className={`common_section ${style.split_section}`}>
     <div className={`container ${style.container}`}>
         <div className={`top_heading left ${style.content}`}>
-            <h2 className='common_heading blue'>Capabilities Designed Around Customer Requirements</h2>
-            <p>Every component begins with understanding the challenge behind it. PMAC’s capabilities combine engineering support, advanced machining expertise, specialised processes and quality validation to support customers throughout the manufacturing journey.
-</p>
-<p>From initial requirement understanding to precision machining and final inspection, our approach focuses on delivering components that meet demanding industrial expectations.
-</p>
+            <h2 className='common_heading blue'>Understanding the requirement is where precision begins</h2>
+            <p>Every component begins with understanding the challenge behind it. PMAC brings together engineering support, advanced machining expertise, specialised processes and quality validation to support customers throughout the manufacturing journey.</p>
+<p>From initial requirement understanding to precision machining and final inspection, these capabilities help deliver industrial components that meet demanding requirements for accuracy, consistency and performance.</p>
         </div>
         <div className={style.image}>
             <Image src="/assets/images/designed-img.png" width={520} height={536} alt=""/>
@@ -314,7 +268,9 @@ export default function page() {
         <div className={`container ${style.container}`}>
             <div className={`top_heading left ${style.content}`}>
                 <h2 className='common_heading white'>Transforming requirements into manufacturable solutions.</h2>
-                <p className='white'>Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum. Sit lorem nulla amet non arcu posuere feugiat quis </p>
+                <p className='white'>A successful component begins with a clear understanding of design intent, manufacturing requirements and production possibilities. PMAC supports customers in turning these requirements into efficient and reliable manufacturing approaches.</p>
+<p className='white'>From drawing interpretation and Design for Manufacturability (DFM) to process planning and new product development, PMAC helps optimise component production from the beginning, supporting a smoother path from development to production.
+</p>
                 <Button link='#' classname="common_btn white_btn" text="Send your requirements" />
             </div>
 
@@ -334,7 +290,7 @@ export default function page() {
 
 
 {/* industry section  */}
-<section className={`common_section ${style.industrial_section}`}>
+{/* <section className={`common_section ${style.industrial_section}`}>
 
   <div className={`section_container`}>
 
@@ -441,7 +397,7 @@ export default function page() {
 
   </div>
 
-</section>
+</section> */}
 
 
 {/* value section  */}
@@ -480,7 +436,9 @@ export default function page() {
 
 
 <h2 className='common_heading blue'>Supporting every stage of component readiness.</h2>
-<p>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque urna morbi ultrices erat.</p>
+<p>Precision manufacturing often requires more than machining alone. Our specialised processes and value-added capabilities support finishing, preparation and other requirements that help bring components closer to their final application.</p>
+<p>These supporting processes help enhance manufacturing efficiency and deliver solutions aligned with customer requirements.
+</p>
   <Button link="#" classname="common_btn blue_btn" text="Enquire Now"/>
   </div>
 
@@ -545,7 +503,8 @@ export default function page() {
     <div className={`container section_container ${style.container}`}>
         <div className={`top_heading center ${style.top_heading}`}>
             <h2 className='common_heading white'>Quality built into every stage of manufacturing.</h2>
-            <p className='white'>At PMAC, precision is not only achieved during machining — it is verified through structured inspection, measurement and process control.</p>
+            <p className='white'>At PMAC, precision is not only achieved during machining; it is verified through structured inspection, measurement and process control.</p>
+            <p className='white'>Our quality and metrology capabilities support dimensional accuracy, consistency and confidence throughout the manufacturing process.</p>
         </div>
 
 <div className={style.qualityContainer}>
@@ -605,8 +564,10 @@ export default function page() {
   <div className={`top_heading`}>
 
     <div className='left'>
-<h2 className='common_heading blue'>Engineering Ideas Into Manufacturable Solutions</h2>
-<p>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque urna morbi ultrices erat.</p>
+<h2 className='common_heading blue'>Understanding Materials. Engineering Better Solutions.</h2>
+<p>Different materials demand different manufacturing approaches. We combine machining expertise with material understanding to develop reliable solutions for industrial applications.</p>
+<p>Our experience with diverse engineering materials supports the production of components designed for performance, durability and accuracy.
+</p>
 
     </div>
 

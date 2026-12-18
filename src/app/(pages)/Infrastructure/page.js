@@ -85,8 +85,8 @@ const processData = [
     },
      {
         icon: "/assets/images/process_icon1.svg",
-        title: "Packing & Dispatch",
-        content: "Completed components are prepared for safe handling, packed appropriately and dispatched for delivery."
+        title: "Inspection & Verification",
+        content: "Components are measured and inspected through defined quality processes to verify conformance with required specifications."
     },
     {
         icon: "/assets/images/process_icon1.svg",
@@ -95,8 +95,8 @@ const processData = [
     },
     {
         icon: "/assets/images/process_icon1.svg",
-        title: "Inspection & Verification",
-        content: "Components are measured and inspected through defined quality processes to verify conformance with required specifications."
+        title: "Packing & Dispatch",
+        content: "Completed components are prepared for safe handling, packed appropriately and dispatched for delivery."
     },
     
    
@@ -253,8 +253,7 @@ export default function page() {
      
 <div className={`content ${style.content} top_heading left ${style.top_heading}`}>
     <h1 className='common_heading white'>Built For Precision. Ready For Complexity.</h1>
-    <p className='white'>PMAC brings together advanced machining infrastructure, integrated manufacturing capabilities and quality systems across its manufacturing facilities, supporting complex components from production through final inspection.
-</p>
+    <p className='white'>PMAC brings together advanced machining infrastructure, integrated manufacturing capabilities and quality systems across its manufacturing facilities, supporting complex components from production through final inspection.</p>
     <Button link='#' classname="common_btn white_btn" text="Enquire Now" />
     
 </div>
@@ -266,8 +265,7 @@ export default function page() {
     <div className={`container section_container ${style.container}`}>
         <div className={`top_heading center`}>
             <h2 className='common_heading blue'>Infrastructure Built Around Capability</h2>
-            <p>PMAC’s manufacturing infrastructure spans three plants at Vayalur, Ranipet and Irungattukottai, bringing together machining, manufacturing, inspection and supporting capabilities across its operations. Together, these facilities provide the scale, technical infrastructure and process discipline required to manufacture complex components with precision, consistency and control.
-</p>
+            <p>PMAC’s manufacturing infrastructure spans three plants at Vayalur, Ranipet and Irungattukottai, bringing together machining, manufacturing, inspection and supporting capabilities across its operations. Together, these facilities provide the scale, technical infrastructure and process discipline required to manufacture complex components with precision, consistency and control.</p>
         </div>
 
         <div className={style.videoContainer}>
@@ -369,8 +367,7 @@ export default function page() {
     <div className={`container section_container ${style.container}`}>
         <div className={`top_heading center`}>
 <h2 className='common_heading blue'>From Material To Finished Component</h2>
-<p>From material receipt and manufacturing preparation to machining, specialised processes, inspection and final dispatch, we bring key stages together to support a connected manufacturing journey.
-</p>
+<p>From material receipt and manufacturing preparation to machining, specialised processes, inspection and final dispatch, we bring key stages together to support a connected manufacturing journey.</p>
         </div>
         
         <div className={style.processCards}>
@@ -483,9 +480,9 @@ export default function page() {
     <div className={`container ${style.container} section_container`}>
         <div className={`${style.content} top_heading left`}>
             <h2 className='common_heading blue'>
-                Digital Quality, Built Into Every Process
+                Digital Quality, Backed By Precise Measurement
             </h2>
-            <p>PMAC’s Digital Quality Management System (DQMS) strengthens quality management through a structured and digitally enabled approach. It supports consistent processes, quality control and greater visibility across manufacturing operations, complementing the inspection and measurement systems that help ensure precision at every stage.</p>
+            <p>PMAC's Digital Quality Management System (DQMS) brings a structured, digital approach to quality management. It keeps processes consistent, strengthens quality control and gives better visibility across manufacturing operations. Our NABL-accredited Metrology Lab supports it with advanced Coordinate Measuring Machines (CMM), in-house calibration and Millipore testing. Together they make sure every component is checked for precision at every stage, from production to final inspection.</p>
         </div>
         {mobile && 
         <Image className={style.mobileImg} src="/assets/images/digital-quality-bg.png" width={1055} height={792} alt=''/>

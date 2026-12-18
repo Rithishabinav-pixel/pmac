@@ -40,9 +40,9 @@ export default function FancyText() {
 
   return (
     <div ref={fancyTextRef} className="white">
-      A technically strong, globally capable and reliable precision
-      engineering and manufacturing partner for OEMs and industrial
-      customers.
+      Five decades of experience, advanced manufacturing capabilities
+      and end-to-end quality control come together to simplify
+      complex requirements for OEMs and industrial customers. 
     </div>
   );
 }

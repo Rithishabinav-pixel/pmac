@@ -74,18 +74,19 @@ export default function page() {
   <section className={`common_section ${style.approach_section}`}>
     <div className={`container section_container ${style.container}`}>
       <div className={`top_heading ${style.top_heading}`}>
-        <h2 className='common_heading blue'>A Quality-First Approach to Precision Engineering</h2>
+        <h2 className='common_heading blue'>Precision You Can Rely On</h2>
       </div>
       <div className={style.approach_container}>
         <div className={style.image}>
           <Image src="/assets/images/award.svg" width={388} height={421} alt=''/>
         </div>
         <div className={`top_heading left ${style.content} ${style.top_heading}`}>
-<p>At PMAC, Quality is at the core of every procedure. We make sure that the items we manufacture meet both the national and international industry standards for quality as well as the expectations of our clients. With over 40 years of experience, the company has created time-tested quality standards and procedures that will produce products with zero faults and low manufacturing costs.</p>
+<p>Quality at PMAC goes beyond the finished component. From sourcing raw materials to shipment and delivery, we maintain quality control, documentation and oversight across the manufacturing journey.</p>
 <ul>
-  <li>Our goal has always been to provide our clients with the right solutions. From acquisition of raw materials to the Shipment and delivery of completed goods, every step of the process is subject to quality control, documentation, and oversight.</li>
-  <li>Through its successful EHS strategy, the company also prioritizes environmental protection and safety.</li>
-  <li>PMAC is fully qualified under ISO 9001 / 14001/45001 via certification from DNV Certification B.V. in the Netherlands.</li>
+  <li><b>Quality From The Start</b><br/>Quality control begins with the acquisition of raw materials and continues through every stage of production.</li>
+  <li><b>Process-Driven Quality</b><br/>Time-tested processes and structured controls help us maintain consistency, accuracy and reliability across our manufacturing operations.</li>
+  <li><b>Measured & Verified</b><br/>Inspection and documentation help ensure that manufactured components meet required specifications and applicable industry standards.</li>
+  <li><b>Safety & Environment</b><br/>Our EHS approach brings environmental protection and workplace safety into the way we operate.</li>
 </ul>
         </div>
       </div>
@@ -98,7 +99,7 @@ export default function page() {
     <div className={`container section_container ${style.container}`}>
       <div className={`top_heading center ${style.top_heading}`}>
         <h2 className='common_heading white'>Certifications That Reflect Our Standards</h2>
-        <p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. </p>
+        <p className='white'>Our certified management systems strengthen our approach to quality, environmental responsibility and occupational health and safety, supporting consistent and responsible operations.</p>
       </div>
 
       <div className={style.cards}>

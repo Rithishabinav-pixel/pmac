@@ -104,7 +104,7 @@ export default function page() {
         <div className={`${style.container} container`}>
             <div className={style.content}>
                 <h2 className='common_heading blue'>A Local Presence For Global Supply</h2>
-                <p>PreciMac Inc. is PMAC’s 100% subsidiary in Houston, USA, established to strengthen customer support and supply operations in the US market. With local representation and warehousing, PreciMac connects US customers with PMAC’s manufacturing capabilities in India, helping simplify inventory management, order fulfilment and delivery coordination. The operation was established alongside PMAC’s Vendor Managed Inventory programme to create a more responsive supply model for customers.</p>
+                <p>PreciMac Inc. is PMAC’s 100% subsidiary in Houston, USA, established to strengthen customer support and supply operations in the US market. With local representation and warehousing, PreciMac connects US customers with PMAC’s manufacturing capabilities in India, helping simplify inventory management, order fulfilment and delivery coordination. The operation was established alongside PMAC’s Vendor Managed Inventory programme to create a more responsive supply model for customers. </p>
   
              <div className={style.specifications}>
                 {specs && specs.map((item,i)=>(

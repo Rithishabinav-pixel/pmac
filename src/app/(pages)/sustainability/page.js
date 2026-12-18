@@ -44,20 +44,20 @@ const stats = [
 
 const accordionData = [
     {
-        title:"Drawing Interpretation",
-        content:"We support a school for children from underprivileged communities in Nandambakkam, Tamil Nadu. Our contribution has included essential learning infrastructure such as projectors, screens, tables and seating, along with ongoing support for maintenance and repairs. Because a better learning environment can open the door to greater possibilities."
+        title:"Supporting Education",
+        content:"We support a school for children from underprivileged communities in Nandambakkam, Tamil Nadu. Our contribution has included essential learning infrastructure such as projectors, screens, tables and seating, along with ongoing support for maintenance and repairs.<br><b>Because a better learning environment can open the door to greater possibilities.</b>"
     },
      {
         title:"Growing Greener Communities",
-        content:"Monitor manufacturing activities and work progress from your office without being physically present at the plant."
+        content:"Our environmental efforts extend beyond our operations. Through tree-planting initiatives across villages in Tamil Nadu, we have contributed to the planting of 6 lakh saplings, helping create greener surroundings and greater awareness of environmental responsibility.<br><b>Small beginnings can grow into something that lasts for generations.</b>"
     },
      {
         title:"Supporting Community Development",
-        content:"Monitor manufacturing activities and work progress from your office without being physically present at the plant."
+        content:"We contribute to community-development initiatives supported by NGOs, Lions Clubs and Rotary Clubs, helping channel resources towards programmes that serve local communities.<br><b>For us, giving back is not simply an obligation. It is a responsibility we are proud to carry.</b>"
     },
      {
         title:"Partnering For A Greener Future",
-        content:"Monitor manufacturing activities and work progress from your office without being physically present at the plant."
+        content:"We proudly support the Vanam India Foundation and its efforts towards tree planting, environmental awareness and sustainable living. Through this association, we continue to support initiatives that encourage greener communities and greater environmental consciousness.<br><b>Because a greener future grows through collective action.</b>"
     },
 ]
 
@@ -84,55 +84,24 @@ const ManufactureData = [
 const PartnerData = [
   {
     icon:"/assets/images/partner.svg",
-    title:"Proven Engineering Expertise",
-    content:"Decades of experience solving demanding machining requirements."
+    title:"Safety First",
+    content:"We conduct HSE awareness workshops, machinery and PPE training, weekly safety briefings and safety drills to strengthen safety awareness across our workplace."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"End-to-End Capability",
-    content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
+    title:"Environmental Responsibility",
+    content:"We continue to work towards reducing our carbon footprint and adopting greener practices, including renewable energy initiatives across our operations."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Advanced Technology",
-    content:"Modern machinery and digital technologies supporting accuracy and efficiency."
+    title:"Responsible Quality",
+    content:"We maintain quality control and documentation across the manufacturing journey, supporting consistent processes from raw-material acquisition through shipment and delivery."
   },
     {
     icon:"/assets/images/partner.svg",
-    title:"Quality-Driven Manufacturing",
-    content:"Defined systems and inspection processes focused on consistency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Diverse Industry Experience",
-    content:"Manufacturing knowledge across multiple industrial applications."
-  },
-    
-   {
-    icon:"/assets/images/partner.svg",
-    title:"Proven Engineering Expertise",
-    content:"Decades of experience solving demanding machining requirements."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"End-to-End Capability",
-    content:"Engineering, machining, inspection and manufacturing support under one ecosystem."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Advanced Technology",
-    content:"Modern machinery and digital technologies supporting accuracy and efficiency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Quality-Driven Manufacturing",
-    content:"Defined systems and inspection processes focused on consistency."
-  },
-    {
-    icon:"/assets/images/partner.svg",
-    title:"Diverse Industry Experience",
-    content:"Manufacturing knowledge across multiple industrial applications."
-  },
+    title:"Responsible Business Practices",
+    content:"Please provide details of PMAC's governance, ethical business, compliance or responsible-supply-chain practices to complete this section."
+  }, 
     
 ]
 
@@ -219,6 +188,11 @@ export default function page() {
 
 <Image className={style.globeImg} src="/assets/images/globe.svg" width={1074} height={362} alt=''/>
 
+<div className={`top_heading center ${style.top_heading}`}>
+            <h3 className='blue'>Making Our Responsibility Measurable.</h3>
+      <p>The numbers behind our initiatives reflect the steps we are taking towards a more responsible, sustainable future.</p>
+</div>
+
 <div className={style.cards}>
     {stats.map((item,index)=>(
         <div className={style.card} key={index}>
@@ -245,7 +219,7 @@ export default function page() {
                     <div className={`${style.accordionItem} ${style.white} ${activeAccordion===i?style.active:""}`} key={i} onClick={()=>setActiveAccordion(i)}>
                         <h3 className='white'>{item.title}</h3>
                         <div className={style.text}>
-                            <p className='white'>{item.content}</p>
+                            <p className='white' dangerouslySetInnerHTML={{__html:item.content}}/>
                         </div>
                     </div>
                 ))}
@@ -264,7 +238,7 @@ export default function page() {
 
   {/* contribution  */}
 
-<section className={`common_section ${style.contribution_section}`}>
+{/* <section className={`common_section ${style.contribution_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={`top_heading center ${style.top_heading}`}>
             <h2 className='common_heading blue'>Our Contribution To The UN Sustainable Development Goals</h2>
@@ -282,7 +256,7 @@ export default function page() {
 
 
     </div>
-</section>
+</section> */}
 
 
 {/* manufacture section  */}
@@ -340,7 +314,8 @@ export default function page() {
   <div className={`top_heading ${style.top_heading} center`}>
 
 
-<h2 className='common_heading blue'>A Manufacturing Partner Built Around Your Requirements.</h2>
+<h2 className='common_heading blue'>Doing What Responsible Manufacturing Demands</h2>
+<p>We believe responsibility begins with how we work, keeping our people safe, reducing our environmental impact and building conscious, disciplined practices into every stage of our operations.</p>
   <Button link="#" classname="common_btn blue_btn" text="Know More"/>
   </div>
 

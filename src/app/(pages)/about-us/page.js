@@ -15,30 +15,30 @@ import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
 const industriesList = [
-  "Earth moving industry","Oil & Gas industry","Shipping","Off-road sectors","Plastic Injection & moulding industry","On-road sector","Elevators & Construction industry","Locomotive Industry",
-  "Compressor Industry","Agriculture and Farm industry","Hydrogen Fuel Cell","Power Generation & General Engineering"
+  "Agriculture & Farm","Compressors","Earthmoving","Elevators & Construction","Locomotive","Shipping","Off-Road","On-Road",
+  "Oil & Gas","Plastic Injection & Moulding","Power Generation & General Engineering "//,"Power Generation & General Engineering"
 ]
 
 const expCards = [
   {
     icon:"/assets/images/exp1.svg",
     title:"Engineering Built For Complexity",
-    content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    content:"Decades of hands-on manufacturing experience help us understand complex requirements and develop practical solutions for intricate and large components.",
   },
   {
     icon:"/assets/images/exp1.svg",
     title:"End-To-End Manufacturing Support",
-    content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    content:"From understanding the initial requirement and sourcing the right materials to machining, inspection and final delivery, we support the complete manufacturing journey with one connected approach.",
   },
   {
     icon:"/assets/images/exp1.svg",
     title:"Technology That Keeps Evolving",
-    content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    content:"We continuously invest in advanced machinery, inspection systems and manufacturing capabilities to meet changing customer requirements and increasingly complex applications.",
   },
   {
     icon:"/assets/images/exp1.svg",
     title:"Quality Built Into Every Process",
-    content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    content:"Structured processes, inspection and quality control support precision, consistency and reliable outcomes throughout the manufacturing journey.",
   },
   
 ]
@@ -46,43 +46,53 @@ const expCards = [
 const timeLine = [
   {
     title:"Where It All Began",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
+    year:"1974",
+    content:"PMAC began in a modest Nandambakkam workshop with a small set of machines, producing components for leading industrial customers."
+  },
+    {
+    title:"Where It All Began",
+    year:"1974",
+    content:"With ₹50,000 and a single lathe, PMAC began in a modest Nandambakkam workshop. The first part it made was a grease nipple, and it went on to supply leading industrial customers."
   },
     {
     title:"Our First Engineering Step",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
+    year:"1975",
+    content:"K. Balasubramanian designed PMAC’s first heat exchanger for Ashok Leyland’s marine engine oil cooling system, expanding our engineering capabilities."
   },
     {
     title:"Investing In Precision",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
-  },
-    {
-    title:"Engineering New Possibilities",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
+    year:"1984",
+    content:"PMAC invested in an HMT AZ11 Horizontal Boring Machine, strengthening our capabilities for precision machining and increasingly demanding component requirements."
   },
   {
-    title:"Where It All Began",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
-  },
-    {
-    title:"Our First Engineering Step",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
-  },
-    {
-    title:"Investing In Precision",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
-  },
-    {
     title:"Engineering New Possibilities",
-    year:"1984-1996",
-    content:"Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis."
+    year:"1985",
+    content:"PMAC developed indigenous replacements for Russian thermal power turbine components at NLC, demonstrating our ability to solve complex engineering challenges."
+  },
+    {
+    title:"Expanding Advanced Machining",
+    year:"2000",
+    content:"PMAC expanded its machining infrastructure with advanced Makino HMCs, enabling us to take on increasingly complex industrial component requirements."
+  },
+    {
+    title:"A Larger Platform For Growth",
+    year:"2013",
+    content:"As our first unit reached capacity, PMAC moved to SIPCOT, expanding its manufacturing infrastructure to support growing customer requirements."
+  },
+    {
+    title:"Stronger Through Adversity",
+    year:"2015-16",
+    content:"Severe flooding disrupted operations, but with support from our partners, PMAC rebuilt, restored deliveries and continued moving forward."
+  },
+    {
+    title:"Taking Precision Global",
+    year:"2017-18",
+    content:"PMAC expanded into compressor components, strengthened large-component machining and secured its first Daimler export order, marking a significant global milestone."
+  },
+    {
+    title:"Building What Comes Next",
+    year:"2022",
+    content:"The groundbreaking ceremony at Vayalur marked the beginning of a new manufacturing facility and another step in PMAC’s continued evolution."
   },
 
 ]
@@ -138,7 +148,7 @@ export default function page() {
      
 <div className={`content top_heading left ${style.top_heading}`}>
     <h1 className='common_heading white'>Five Decades Of Precision. Built Forward.</h1>
-    <p className='white'>PMAC brings more than five decades of engineering experience to every challenge, combining proven manufacturing expertise with evolving technologies and capabilities for the industries of tomorrow.</p>
+    <p className='white'>PMAC brings more than five decades of engineering experience to every challenge, combining proven manufacturing expertise with evolving technologies and capabilities for the industries of tomorrow. </p>
     <Button link='#' classname="common_btn white_btn" text="Enquire Now" />
     
 </div>
@@ -152,11 +162,10 @@ export default function page() {
 
 <div className={style.left}>
   <div className='top_heading left'>
-    <h2 className='common_heading blue'>A Legacy Built To Stand The Test 
-Of Time.</h2>
-<p>What began in 1974 as a modest workshop in Nandambakkam has grown into Precision Machine & Auto Components (PMAC), a precision manufacturing enterprise shaped by more than five decades of engineering experience. PMAC started with basic machining equipment and early work for industries including automotive and electrical manufacturing. 
+    <h2 className='common_heading blue'>A Legacy Built To Stand The Test Of Time.</h2>
+<p>What began in 1974 as a modest workshop in Nandambakkam, Chennai, has grown into Precision Machine & Auto Components (PMAC), a precision manufacturing enterprise shaped by more than five decades of engineering experience. K. Balasubramanian started the business with an investment of ₹50,000 and a single lathe, and the first part PMAC made was a grease nipple. In the early years, PMAC supplied wheel hubs and grease nipples to Ashok Leyland, along with fasteners for English Electric Company.
 </p>
-<p>Over the years, the company expanded into complex machining, custom-built machines and specialised engineering solutions, continually investing in technology and capability. From its early partnerships with leading industrial companies to its growing global presence, PMAC’s journey has been defined by learning, adapting and building for what comes next. Today, that legacy continues to shape every component, process and solution we deliver.
+<p>Under K. Balasubramanian's leadership, PMAC grew beyond component manufacturing into custom-built machines and Special Purpose Machines (SPMs). These included mixers, blenders, rotary furnaces and turntables for the chemical and aluminium smelting industries. Through continued investment in technology and capability, the company expanded into complex machining and specialised engineering solutions. From its early partnerships with leading industrial companies to its growing global presence, PMAC's journey has been defined by learning, adapting and building for what comes next. Today, that legacy continues to shape every component, process and solution we deliver.
 </p>
   </div>
 </div>
@@ -298,8 +307,7 @@ Of Time.</h2>
   <section className={`common_section blue_bg ${style.leader_section}`}>
     <div className={`container section_container ${style.container}`}>
       <div className={`top_heading left ${style.top_heading}`}>
-<h2 className='common_heading white'>The People Behind The Beginning</h2>
-<p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.</p>
+<h2 className='common_heading white'>The People Behind The Beginning</h2> 
       </div>
 
 <div className={style.cards}>

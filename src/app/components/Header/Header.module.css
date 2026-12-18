@@ -58,7 +58,7 @@ filter: invert(1) brightness(100);
 #header .container nav ul{
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 25px;
 }
 
 #header .container nav ul li a img{

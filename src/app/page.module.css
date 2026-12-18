@@ -18,7 +18,7 @@
 
 .heroSection .heroSwiper{
     width: 100%;
-    max-width: 525px;
+    max-width:800px;
     margin-left: unset;
 }
 
@@ -48,8 +48,8 @@
 }
 
 .statsSection .statsCounters .stat{
-    width: calc(20% - 16px);
-    gap: 24px;
+    width: calc(25% - 16px);
+    gap: 25px;
 }
 
 .statsSection .statsCounters .stat h2{
