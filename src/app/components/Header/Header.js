@@ -18,12 +18,16 @@ const NavLinks = [
       { label:"Indutries1",link:"#"},{ label:"Indutries1",link:"#"},{ label:"Indutries1",link:"#"},{ label:"Indutries1",link:"#"},
     ]
   },
-  {
+  // {
+  //   label:"Capability",
+  //   link:"/capabilities",
+  //   children:[
+  //     { label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},
+  //   ]
+  // },
+   {
     label:"Capability",
-    link:"/capabilities",
-    children:[
-      { label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},{ label:"Capability1",link:"#"},
-    ]
+    link:"/capabilities"
   },
    {
     label:"Manufacturing",

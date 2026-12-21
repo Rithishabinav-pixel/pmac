@@ -12,7 +12,7 @@ import ProductStats from '../ProductStats';
 
 const heroContent = {
     title:"Precision For Systems That Move",
-    content:"PMAC supports elevator and construction applications with precision-machined components built around demanding requirements for accuracy, consistency and reliable performance.",
+    content:"PMAC supports elevator and construction equipment applications with precision-machined components manufactured to customer specifications. Our focus is dimensional accuracy, consistent quality and dependable component fit.",
     bgImage:"/assets/images/agriculture-farm-bg.png",
     mobileImage:"/assets/images/agriculture-farm-bg.png"
 }

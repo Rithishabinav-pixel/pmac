@@ -37,9 +37,8 @@ const specs = [
 ];
 
 const mates = [
-    {
-        count: "",
-        text: "Cast Steel | "
+    { 
+        text: "Cast Steel | Alloy Steel | Stainless Steel"
     }, 
 ];
 
@@ -124,7 +123,7 @@ export default function page() {
         <div className={`${style.container} container section_container`}>
             <div className={`top_heading center`}>
                 <h2 className='common_heading white'>Precision For Compressor Components</h2>
-                <p className='white'>As experienced compressor parts manufacturers, we machine critical components such as crankcases and cylinders, with the dimensional control and manufacturing consistency required for reliable compressor assembly and performance.</p>
+                <p className='white'>As experienced compressor parts manufacturers, we machine critical components such as crankcases and cylinders, with the dimensional control and manufacturing consistency required for reliable compressor assembly and performance. </p>
            <Button link="#" classname={`common_btn white_btn`} text={`Enquire Now`}/>
             </div>
 

@@ -12,7 +12,7 @@ import ProductStats from '../ProductStats';
 
 const heroContent = {
     title:"Precision For Heavy-Duty Performance",
-    content:"When heavy equipment demands strength, accuracy and dependable component fit, we bring decades of machining experience and specialised capabilities to help customers build with greater confidence.",
+    content:"Earthmoving equipment relies on large, complex components that must meet demanding requirements for strength, dimensional accuracy and fit. PMAC applies its machining experience and specialised capabilities to support the manufacture of components for heavy-duty equipment.",
     bgImage:"/assets/images/agriculture-farm-bg.png",
     mobileImage:"/assets/images/agriculture-farm-bg.png"
 }
