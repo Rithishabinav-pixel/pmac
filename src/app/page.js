@@ -98,18 +98,19 @@ const ManufactureData = [
  content:"Grinding, honing, washing, specialised machining and other value-added processes help us address the additional requirements needed to bring components closer to completion.",
  link:"#",
  image:"/assets/images/man4.png"
+
   },
     {
  title:"Quality & Metrology",
  content:"Advanced inspection and metrology capabilities help verify dimensional accuracy, maintain process control and deliver precision components that meet defined specifications.",
  link:"#",
- image:"/assets/images/man1.png"
+ image:"/assets/images/man5.png"
   },
     {
  title:"Materials Expertise",
  content:"Our experience across cast iron, ductile iron, steel, aluminium and other applicable alloys helps us adapt manufacturing approaches to diverse component requirements.",
  link:"#",
- image:"/assets/images/man2.png"
+ image:"/assets/images/man6.png"
   },
 
 ]
