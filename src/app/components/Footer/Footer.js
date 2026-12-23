@@ -30,8 +30,7 @@ const menuLinks = [
       {
         label:"Resources",
         menu:[
-            {label:"Blogs",link:"#"},
-            {label:"Case Studies",link:"#"},
+            {label:"Blogs",link:"#"}, 
             {label:"News & Events",link:"#"},
             {label:"FAQ’s",link:"#"}
         ]

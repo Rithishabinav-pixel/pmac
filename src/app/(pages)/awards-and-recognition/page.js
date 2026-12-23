@@ -9,20 +9,20 @@ import Image from 'next/image';
 const certifications = [
   {
     icon:"/assets/images/cert-icon.svg",
-    number:"10000471782-MSC-RvA-IND",
-    validity:"17 Nov, 2021 - 16 Nov, 2024",
+    number:"ISO 9001:2015",
+    validity:"21 May 2025 – 20 May 2028",
     asset:"/"
   },
   {
     icon:"/assets/images/cert-icon.svg",
-    number:"10000471782-MSC-RvA-IND",
-    validity:"17 Nov, 2021 - 16 Nov, 2024",
+    number:"ISO 14001:2015",
+    validity:"21 May 2025 – 20 May 2028",
     asset:"/"
   },
   {
     icon:"/assets/images/cert-icon.svg",
-    number:"10000471782-MSC-RvA-IND",
-    validity:"17 Nov, 2021 - 16 Nov, 2024",
+    number:"ISO 45001:2018",
+    validity:"21 May 2025 – 20 May 2028",
     asset:"/"
   },
 ]

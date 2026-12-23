@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "./components/Footer/Footer";
-
+import Aos from "./components/Aos";
 
 
 export const metadata = {
@@ -16,7 +16,7 @@ export default function RootLayout({ children }) {
         <link rel="stylesheet" href="https://use.typekit.net/acy6xtk.css"></link>
       </head>
       <body>
-        
+        <Aos/>
         {children}
         <Footer/>
         </body>

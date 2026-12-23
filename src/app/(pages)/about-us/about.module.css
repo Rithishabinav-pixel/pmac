@@ -41,8 +41,8 @@
     width: 227px;
     aspect-ratio: 1 / 1;
     position: absolute;
-    bottom: 0;
-    left: 0;
+    bottom: 30px;
+    left: 30px;
 }
 
 .industries_section .container{

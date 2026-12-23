@@ -89,7 +89,7 @@ transform-origin: bottom center;
 #footer .actionsContainer .column ul li a:hover,
 #footer .othersContainer .contactInfo ul li a:hover,
 #footer .bottomContainer ul li a:hover{
-    color: var(--blue);
+    color: white;
 }
 
 #footer .othersContainer .contactInfo ul li a{

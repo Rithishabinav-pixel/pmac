@@ -26,17 +26,17 @@ const expCards = [
     content:"Decades of hands-on manufacturing experience help us understand complex requirements and develop practical solutions for intricate and large components.",
   },
   {
-    icon:"/assets/images/exp1.svg",
+    icon:"/assets/images/exp2.svg",
     title:"End-To-End Manufacturing Support",
     content:"From understanding the initial requirement and sourcing the right materials to machining, inspection and final delivery, we support the complete manufacturing journey with one connected approach.",
   },
   {
-    icon:"/assets/images/exp1.svg",
+    icon:"/assets/images/exp3.svg",
     title:"Technology That Keeps Evolving",
     content:"We continuously invest in advanced machinery, inspection systems and manufacturing capabilities to meet changing customer requirements and increasingly complex applications.",
   },
   {
-    icon:"/assets/images/exp1.svg",
+    icon:"/assets/images/exp4.svg",
     title:"Quality Built Into Every Process",
     content:"Structured processes, inspection and quality control support precision, consistency and reliable outcomes throughout the manufacturing journey.",
   },
@@ -104,10 +104,6 @@ const certificates = [
   "/assets/images/cert4.png",
   "/assets/images/cert5.png",
   "/assets/images/cert1.png",
-  "/assets/images/cert2.png",
-  "/assets/images/cert3.png",
-  "/assets/images/cert4.png",
-  "/assets/images/cert5.png",
 ]
 
 export default function page() {

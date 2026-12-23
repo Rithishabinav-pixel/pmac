@@ -16,6 +16,7 @@ import FancyText from './components/FancyText';
 import Image from 'next/image';
 import Link from 'next/link';
 import MapLines from './components/MapLines';
+import Aos from './components/Aos';
 
 
 
@@ -222,24 +223,29 @@ const PartnerData = [
     content:"More than five decades of hands-on engineering experience help us approach intricate and large component requirements with practical manufacturing understanding."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/partner-1.svg",
     title:"One Connected Manufacturing Journey",
     content:"From understanding the requirement and material preparation to machining, inspection and final delivery, we support the component through an integrated process."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/partner-2.svg",
     title:"Capability That Keeps Evolving",
     content:"We continually invest in advanced machinery, inspection systems and manufacturing capabilities to keep pace with increasingly complex customer requirements."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/partner-3.svg",
     title:"Precision You Can Verify",
     content:"Structured processes, quality controls and inspection systems help maintain dimensional accuracy, consistency and reliable outcomes throughout manufacturing."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/partner-4.svg",
     title:"Built Around Your Requirements",
     content:"Every component presents a different challenge. Our engineering and manufacturing approach adapts to the geometry, scale, material and precision required for the application."
+  },
+  {
+    icon:"/assets/images/partner.svg",
+    title:"Experience That Understands Complexity",
+    content:"More than five decades of hands-on engineering experience help us approach intricate and large component requirements with practical manufacturing understanding."
   },
     
   //  {
@@ -280,7 +286,7 @@ export default function page() {
 
   return (
     <>
-
+ <Aos/>
 
         <Header headerStyle="transparent" />
 
@@ -326,13 +332,13 @@ export default function page() {
     </section>
 
     {/* stats section  */}
-<section className={`common_section_inner blue_bg ${style.statsSection}`}>
+<section className={`common_section_inner blue_bg  ${style.statsSection}`}>
 
   <div className={`container ${style.container}`}>
 
     <div className={style.statsCounters}>
       {Stats.map((item,index)=>(
-        <div className={style.stat} key={index}>
+        <div className={style.stat} key={index} data-aos="fade-up" data-aos-delay={index*100}>
           <h2 className='white'>{item.text && item.text} {item.count && item.count} {item.increment?"+":""}</h2>
           <p className='white'>{item.content}</p>
         </div>
@@ -353,12 +359,12 @@ export default function page() {
 <section className={`common_section   ${style.businessSection}`}>
 <div className={`container ${style.container}`}>
 
-  <div className={style.left}>
+  <div className={style.left} data-aos="fade-right" data-aos-delay="100">
 <h2 className='common_heading blue'>Precision Has Been Our Business For Generations</h2>
 <Image src="/assets/images/business_img.svg" width={641} height={471} alt=''/>
   </div>
 
-   <div className={style.right}>
+   <div className={style.right} data-aos="fade-left" data-aos-delay="200">
 <Image src="/assets/images/business-group.svg" width={641} height={471} alt=''/>
 <div className={style.content}>
   <p>Since 1974, PMAC has evolved from a modest machining workshop into a precision manufacturing enterprise built around complex engineering requirements. With over five decades of experience, we combine engineering expertise, advanced manufacturing capabilities and quality-focused processes to deliver precision components across diverse industries. </p>
@@ -381,11 +387,11 @@ export default function page() {
   <div className={`top_heading`}>
 
     <div className='left'>
-<h2 className='common_heading white'>Making Complex Designs Production-Ready</h2>
+<h2 className='common_heading white' data-aos="fade-right" data-aos-delay="300">Making Complex Designs Production-Ready</h2>
 
     </div>
 
-    <div className='right'>
+    <div className='right' data-aos="fade-left" data-aos-delay="400">
   <Button link="#" classname="common_btn white_btn" text="Explore Our Capabilities"/>
     </div>
 
@@ -467,9 +473,11 @@ export default function page() {
   <div className={`top_heading center`}>
 
 
-<h2 className='common_heading blue'>Built Around Every Industry’s Demands</h2>
-<p>From agriculture to power generation, we adapt our precision manufacturing expertise to diverse industrial requirements.</p>
+<h2 className='common_heading blue' data-aos="fade-up" data-aos-delay="400">Built Around Every Industry’s Demands</h2>
+<p data-aos="fade-up" data-aos-delay="500">From agriculture to power generation, we adapt our precision manufacturing expertise to diverse industrial requirements.</p>
+<div className='center' data-aos="fade-up" data-aos-delay="400">
   <Button link="#" classname="common_btn blue_btn" text="View All Industries"/>
+</div>
   </div>
 
 
@@ -554,7 +562,7 @@ export default function page() {
 {/* engineer section  */}
 <section className={`common_section black_bg ${style.engineerSection}`}>
 <div className={`container ${style.container}`}>
-  <div className={style.left}>
+  <div className={style.left} data-aos="fade-right" data-aos-delay="300">
  <div className={`top_heading left`}>
 <h2 className='common_heading white'>Where Engineering Meets Execution</h2>
 <p className='white'>Our manufacturing ecosystem brings together modern infrastructure, precision machinery, specialised processes and quality control to take complex component requirements from production through inspection and delivery.</p>
@@ -568,7 +576,7 @@ export default function page() {
 
   </div>
 
-  <div className={style.right}>
+  <div className={style.right} data-aos="fade-left" data-aos-delay="400">
     {EngineerData.map((item,index)=>(
       <div className={style.card} key={index}>
         <Image src={item.icon} width={80} height={80} alt={item.title}></Image>
