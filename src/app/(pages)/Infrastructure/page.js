@@ -35,27 +35,27 @@ const stats = [
 
 const EngineerData = [
     {
-        icon: "/assets/images/e1.svg",
+        icon: "/assets/images/clean-icn.svg",
         title: "Clean & Organised Workplace",
         content: "A structured shop floor supports cleanliness, order and smoother movement across day-to-day manufacturing operations."
     },
     {
-        icon: "/assets/images/e2.svg",
+        icon: "/assets/images/integrated-icn.svg",
         title: "Integrated Manufacturing Spaces",
         content: "Machining, inspection, packing, stores and supporting functions are organised across PMAC’s manufacturing facilities."
     },
     {
-        icon: "/assets/images/e3.svg",
+        icon: "/assets/images/machine-icn.svg",
         title: "Purpose-Built Machine Shop",
         content: "Dedicated manufacturing areas provide the infrastructure and space required for diverse machining requirements."
     },
     {
-        icon: "/assets/images/e4.svg",
+        icon: "/assets/images/in-house-icn.svg",
         title: "In-House Technical Support",
         content: "Tooling, maintenance and supporting infrastructure help keep manufacturing operations running with greater continuity."
     },
     {
-        icon: "/assets/images/e5.svg",
+        icon: "/assets/images/inspection-icn.svg",
         title: "Controlled Inspection Areas",
         content: "Dedicated inspection spaces support quality verification and measurement across different stages of the manufacturing journey."
     },
@@ -64,37 +64,37 @@ const EngineerData = [
 
 const processData = [
     {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/material-icn.svg",
         title: "Material Receipt",
         content: "Materials and incoming components are received and checked against defined requirements before entering production."
     },
     {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/manufacturing-icn.svg",
         title: "Manufacturing Preparation",
         content: "Production requirements, tooling and processes are prepared around the component’s specifications and manufacturing needs."
     },
     {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/precision-icn.svg",
         title: "Precision Machining",
         content: "Advanced CNC machining transforms materials into complex components with the required accuracy, consistency and dimensional control."
     },
     {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/specialised-icn.svg",
         title: "Specialised Processes",
         content: "Where required, additional processes such as grinding, welding, heat treatment, washing and finishing support component completion."
     },
      {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/inspection-icn-nw.svg",
         title: "Inspection & Verification",
         content: "Components are measured and inspected through defined quality processes to verify conformance with required specifications."
     },
     {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/documentation-icn.svg",
         title: "Documentation & Review",
         content: "Quality records and required documentation are reviewed to support process control, traceability and customer requirements."
     },
     {
-        icon: "/assets/images/process_icon1.svg",
+        icon: "/assets/images/packing-icn.svg",
         title: "Packing & Dispatch",
         content: "Completed components are prepared for safe handling, packed appropriately and dispatched for delivery."
     },
@@ -156,53 +156,59 @@ const ManufactureData = [
 
 const products = [
     {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/horizontal-machining-centre-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
         productName:"Horizontal Machining Centre",
         weight:"25 Kgs to 500 Kgs",
     },
      {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/vertical-machining-centre-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Centre Housing",
+        productName:"Vertical Machining Centre",
         weight:"25 Kgs to 500 Kgs",
     },
      {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/vertical-turning-centre-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Multispeed Gearbox",
+        productName:"Vertical Turning Centre",
         weight:"25 Kgs to 500 Kgs",
     },
      {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/vertical-turret-lathe-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Front Axle",
+        productName:"Vertical Turret Lathe",
         weight:"25 Kgs to 500 Kgs",
     },
     {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/horizontal-boring-milling-machine-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Horizontal Machining Centre",
+        productName:"Horizontal Boring and Milling Machine",
         weight:"25 Kgs to 500 Kgs",
     },
      {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/radial-drilling-machines-icn.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Centre Housing",
+        productName:"Radial Drilling Machines",
         weight:"25 Kgs to 500 Kgs",
     },
      {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/grinding-machine-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Multispeed Gearbox",
+        productName:"Grinding Machine",
         weight:"25 Kgs to 500 Kgs",
     },
      {
-         image:"/assets/images/man1.png",
+         image:"/assets/images/CMM-facility-img.webp",
          content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"Front Axle",
+        productName:"CMM Facility",
         weight:"25 Kgs to 500 Kgs",
-    }
+    },
+    {
+      image:"/assets/images/tool-crib-img.webp",
+      content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+     productName:"Tool Crib",
+     weight:"25 Kgs to 500 Kgs",
+ }
 ]
 
 
@@ -273,7 +279,7 @@ export default function page() {
                 <video ref={videoRef}
       width="1280"
       height="720"
-      poster="/assets/images/infra-video-poster.png"
+      poster="/assets/images/infra-video-poster.jpg"
       preload="none"
       autoPlay={play}
       muted={play}

@@ -62,7 +62,7 @@
     position: absolute;
     content: '';
     inset: 0;
-    background: linear-gradient(104deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 65.49%),rgba(211, 211, 211, 0) -0.321px 0px / 108.739% 100% no-repeat;
+    background: linear-gradient(0deg, #000000e3 0%, #0000 65.49%), #d3d3d300 -.321px 0 / 108.739% 100% no-repeat;
 }
 
 .video_section .videoContainer video{

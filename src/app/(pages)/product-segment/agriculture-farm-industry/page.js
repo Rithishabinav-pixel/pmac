@@ -39,40 +39,40 @@ const specs = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/axle-img.webp",
+        productName:"Axle",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/tc-housing-img.webp",
+        productName:"TC housing",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
+        image:"/assets/images/prduct-img.webp",
         productName:"Multispeed Gearbox",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/front-gear-box-img.webp",
+        productName:"Front Grear Box",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/centre-housing-img.webp",
+        productName:"Center Housing",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/tafe-img.webp",
+        productName:"TAFE",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
 ]
 

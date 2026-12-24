@@ -46,41 +46,23 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/crank-case-img.webp",
+        productName:"Crank Case - Mayakawa- Compressor",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
+        image:"/assets/images/connecting-rod-img.webp",
+        productName:"Connecting Rod",
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
+        image:"/assets/images/ci-img.webp",
         productName:"Multispeed Gearbox",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
+        // weight:"25 Kgs to 500 Kgs",
+        // material:"Cast Iron"
+    }
 ]
 
 export default function page() {
@@ -106,7 +88,7 @@ export default function page() {
             <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/compressor-cabinet-img.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

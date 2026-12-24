@@ -44,7 +44,7 @@ const NavLinks = [
   },
   {
     label: "Manufacturing",
-    link: "#",
+    link: "/Infrastructure",
   },
   {
     label: "Sustainability",

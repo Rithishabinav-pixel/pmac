@@ -14,8 +14,8 @@ export default function ProductsGrid({products}) {
                     </div>
                     <div className={style.content}>
                         <h3>{item.productName}</h3>
-                        <div> <p className={`${style.label} ${style.weight}`}>Weight :</p> <p>{item.weight}</p> </div>
-                        <div> <p className={`${style.label} ${style.material}`}>Material :</p> <p>{item.material}</p> </div>
+                        {/* <div> <p className={`${style.label} ${style.weight}`}>Weight :</p> <p>{item.weight}</p> </div>
+                        <div> <p className={`${style.label} ${style.material}`}>Material :</p> <p>{item.material}</p> </div> */}
 
                     </div>
                 </div>
