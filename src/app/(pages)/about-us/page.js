@@ -394,7 +394,7 @@ export default function page() {
 
 
   {/* journey  */}
-    <section className={`common_section ${style.journey_section}`}>
+    <section id="award-recognition" className={`common_section ${style.journey_section}`}>
       <div className='section_container'>
     <div className={`container  ${style.container}`}>
       <div className={`top_heading left ${style.top_heading}`}>

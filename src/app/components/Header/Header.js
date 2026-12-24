@@ -17,8 +17,8 @@ const NavLinks = [
       { label: "Vision & Mission", link: "/about-us#vision-mission" },
       { label: "Leadership", link: "/about-us#team" },
       { label: "Miliestones", link: "/about-us#milestones" },
-      { label: "Awards & Accreditations", link: "/awards-and-recognition" },
-      { label: "Quality & Certificate", link: "/about-us" },
+      { label: "Awards & Accreditations", link: "/about-us#awards-accreditations" },
+      { label: "Quality & Certificate", link: "/quality-certifications" },
     ],
   },
   {
@@ -30,12 +30,13 @@ const NavLinks = [
       { label: "Earthmoving Industry", link: "/product-segment/earthmoving-industry" },
       { label: "Elevators & Construction Industry", link: "/product-segment/elevators-construction-industry" },
       { label: "Locomotive Industry", link: "/product-segment/locomotive-industry" },
+      { label: "Shipping & Marine Industry", link: "/product-segment/shipping-marine-industry" },
       { label: "Off-Road Industry", link: "/product-segment/off-road-industry" },
       { label: "On-Road Industry", link: "/product-segment/on-road-industry" },
       { label: "Oil & Gas Industry", link: "/product-segment/oil-gas-industry" },
       { label: "Plastic Injection & Moulding Industry", link: "/product-segment/plastic-injection-moulding-industry" },
       { label: "Power Generation & General Engineering Industry", link: "/product-segment/power-generation-general-engineering-industry" },
-      { label: "Shipping & Marine Industry", link: "/product-segment/shipping-marine-industry" },
+      
     ],
   },
   {
@@ -44,7 +45,7 @@ const NavLinks = [
   },
   {
     label: "Manufacturing",
-    link: "/Infrastructure",
+    link: "/infrastructure",
   },
   {
     label: "Sustainability",
