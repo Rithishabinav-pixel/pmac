@@ -8,23 +8,25 @@ const menuLinks = [
     {
         label:"Quick Links",
         menu:[
-            {label:"Home",link:"#"},
-            {label:"About Us",link:"#"},
-            {label:"Industries",link:"#"},
-            {label:"Manufacturing",link:"#"},
-            {label:"Sustainability",link:"#"},
-            {label:"Careers",link:"#"},
-            {label:"Feedbacks",link:"#"},
-            {label:"Contact Us",link:"#"},
+            {label:"Home",link:"/"},
+            {label:"About Us",link:"/about-us"},
+            {label:"Industries",link:"/industries"},
+            {label:"Manufacturing",link:"/infrastructure"},
+            {label:"Sustainability",link:"/sustainability"},
+            {label:"Careers",link:"/careers"},
+            {label:"Feedbacks",link:"/feedback"},
+            {label:"Contact Us",link:"/contact"},
         ]
     },
      {
         label:"Capability",
         menu:[
-            {label:"Engineering & Product Development",link:"#"},
-            {label:"Design for Manufacturability (DFM)",link:"#"},
-            {label:"Prototype & New Product Development",link:"#"},
-            {label:"Material Expertise ",link:"#"}
+            {label:"Engineering & Manufacturing Development",link:"/capabilities"},
+            {label:"Precision Machining",link:"/capabilities"},
+            {label:"Casting & Machined Castings",link:"/capabilities"},
+            {label:"Specialised Processes & Value-added Manufacturing ",link:"/capabilities"},
+            {label:"Quality & Metrology",link:"/capabilities"},
+            {label:"Materials Expertise",link:"/capabilities"}
         ]
     },
       {
@@ -48,11 +50,11 @@ export default function Footer() {
         <h2 className='common_heading white'>Have A Complex Component Requirement?</h2>
         <p className='white'>Share your drawing, specification or manufacturing requirement with PMAC. Let’s explore how our engineering, machining and manufacturing capabilities can bring your requirement to production.</p>
         <div className={style.buttons}>
-         <Button link="#" classname="common_btn white_btn" text='Discuss Your Requirement' />
-         <Button link="#" classname="common_btn white_stroked_btn" text='Contact Our Team' />
+         <Button link="/contact" classname="common_btn white_btn" text='Discuss Your Requirement' />
+         <Button link="/contact" classname="common_btn white_stroked_btn" text='Contact Our Team' />
         </div>
         <div className={style.linkCta}>
-            <p className='white'>Looking for a specific machining capability? </p> <Button link="#" classname="link link_white" text="Learn more"/>
+            <p className='white'>Looking for a specific machining capability? </p> <Button link="/capabilities" classname="link link_white" text="Learn more"/>
             
         </div>
         </div>
@@ -96,11 +98,11 @@ export default function Footer() {
        </div>
 
        <div className={style.newsletter}>
-        <h3 className='white'>Subscribe to Our Newsletter</h3>
-        <p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. </p>
+        <h3 className='white'>Subscribe To Our Newsletter</h3>
+        <p className='white'>Stay updated with the latest from PMAC, including new capabilities, industry insights, company milestones and career opportunities, delivered straight to your inbox. </p>
         <form>
             <input type='email' placeholder='Enter your email address' required/>
-            <button type='submit'>Submit</button>
+            <button type='submit'>Subscribe</button>
         </form>
        </div>
 

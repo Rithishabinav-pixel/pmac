@@ -26,8 +26,8 @@ const HeroSliderData = [
     title:"Precision That Simplifies Complexity. From India. Built For The World.",
     content:"With five decades of engineering experience, PMAC combines advanced manufacturing, precision machining and quality control to deliver complex components for OEMs and industrial customers worldwide.",
     links:[
-      {label:"Explore Our Capabilities",link:"#"},
-      {label:"Discuss Your Requirement",link:"#"},
+      {label:"Explore Our Capabilities",link:"/capabilities"},
+      {label:"Discuss Your Requirement",link:"/contact"},
     ]
   },
   // {
@@ -54,24 +54,31 @@ const Stats=[
     text:"",
     count:50,
     increment:true,
-    content:"Engineering & Manufacturing Experience."
+    content:"Engineering & Manufacturing Experience"
   },
   {
-    text:"2.5 L Sq. Ft.", 
+    text:"2.5L Sq. Ft.", 
     increment:false,
-    content:"Serving diverse industrial applications."
+    content:"Integrated Vayalur Manufacturing Facility"
   },
   {
     text:"",
-    count:100,
+    count:"100",
     increment:true,
-    content:"Advanced CNC & Production Equipment."
+    content:"Advanced CNC & Production Equipment"
   },
+  // {
+  //   text:"",
+  //   count:"10+",
+  //   increment:true,
+  //   content:"Industries Served Worldwide"
+  // },
+
   {
     text:"",
-    count:10,
+    count:"10",
     increment:true,
-    content:"Industries Served."
+    content:"Industries Served Worldwide"
   }, 
 ]
 
@@ -79,38 +86,38 @@ const ManufactureData = [
   {
  title:"Engineering & Product Development",
  content:"From drawing interpretation and DFM to process planning and product development, we help translate complex requirements into practical, manufacturable solutions.",
- link:"#",
+ link:"/capabilities",
  image:"/assets/images/man1.png"
   },
     {
  title:"Precision Machining",
  content:"Advanced CNC machining capabilities enable us to produce complex and large engineering components with dimensional accuracy, consistency and repeatability.",
- link:"#",
+ link:"/capabilities",
  image:"/assets/images/man2.png"
   },
     {
  title:"Casting & Machined Castings",
  content:"Our machining expertise helps transform cast components into finished precision components, supporting demanding applications where accuracy, strength and reliability matter.",
- link:"#",
+ link:"/capabilities",
  image:"/assets/images/man3.png"
   },
     {
  title:"Specialised Processes",
  content:"Grinding, honing, washing, specialised machining and other value-added processes help us address the additional requirements needed to bring components closer to completion.",
- link:"#",
+ link:"/capabilities",
  image:"/assets/images/man4.png"
 
   },
     {
  title:"Quality & Metrology",
  content:"Advanced inspection and metrology capabilities help verify dimensional accuracy, maintain process control and deliver precision components that meet defined specifications.",
- link:"#",
+ link:"/capabilities",
  image:"/assets/images/man5.png"
   },
     {
  title:"Materials Expertise",
  content:"Our experience across cast iron, ductile iron, steel, aluminium and other applicable alloys helps us adapt manufacturing approaches to diverse component requirements.",
- link:"#",
+ link:"/capabilities",
  image:"/assets/images/man6.png"
   },
 
@@ -120,54 +127,60 @@ const IndustriesData = [
   {
     image:"/assets/images/ind1.png",
     text:"Agriculture & Farm",
-    link:"#"
+    link:"/product-segment/agriculture-farm-industry"
   },
    {
     image:"/assets/images/ind2.png",
     text:"Compressors",
-    link:"#"
+    link:"/product-segment/compressors"
+
   },
    
    {
     image:"/assets/images/ind3.png",
     text:"Earthmoving",
-    link:"#"
+    link:"/product-segment/earthmoving"
   },
    {
     image:"/assets/images/ind4.png",
     text:"Elevators & Construction",
-    link:"#"
+    link:"/product-segment/elevators-construction"
   },
   {
     image:"/assets/images/ind5.png",
     text:"Locomotive",
-    link:"#"
+    link:"/product-segment/locomotive"
+  },
+  {
+    image:"/assets/images/ind5.png",
+    text:"Shipping & Marine",
+    link:"/product-segment/shipping-marine"
   },
    {
     image:"/assets/images/ind1.png",
-    text:"Agriculture & Farm",
-    link:"#"
+    text:"Off-Road",
+    link:"/product-segment/off-road"
   },
    {
     image:"/assets/images/ind2.png",
-    text:"Compressors",
-    link:"#"
+    text:"On-Road",
+    link:"/product-segment/on-road"
   },
    
    {
     image:"/assets/images/ind3.png",
-    text:"Earthmoving",
-    link:"#"
+    text:"Oil & Gas",
+    link:"/product-segment/oil-gas"
   },
    {
     image:"/assets/images/ind4.png",
-    text:"Elevators & Construction",
-    link:"#"
+    text:"Plastic Injection & Moulding",
+    link:"/product-segment/plastic-injection-moulding"
   },
   {
     image:"/assets/images/ind5.png",
-    text:"Locomotive",
-    link:"#"
+    text:"Power Generation & General Engineering",
+    link:"/product-segment/power-generation-general-engineering"
   },
 ]
 
@@ -388,7 +401,7 @@ export default function page() {
   <p>Since 1974, PMAC has evolved from a modest machining workshop into a precision manufacturing enterprise built around complex engineering requirements. With over five decades of experience, we combine engineering expertise, advanced manufacturing capabilities and quality-focused processes to deliver precision components across diverse industries. </p>
   <p>From understanding the initial requirement to machining, inspection and final delivery, we bring an end-to-end approach that helps customers simplify complexity and build with confidence.
  </p>
-  <Button link="#" classname="common_btn blue_btn" text="Discover PMAC"/>
+  <Button link="/about-us" classname="common_btn blue_btn" text="Discover PMAC"/>
 </div>
   </div>
 
@@ -410,7 +423,7 @@ export default function page() {
     </div>
 
     <div className='right' data-aos="fade-left" data-aos-delay="400">
-  <Button link="#" classname="common_btn white_btn" text="Explore Our Capabilities"/>
+  <Button link="/capabilities" classname="common_btn white_btn" text="Explore Our Capabilities"/>
     </div>
 
   </div>
@@ -493,9 +506,9 @@ export default function page() {
 
 <h2 className='common_heading blue' data-aos="fade-up" data-aos-delay="400">Built Around Every Industry’s Demands</h2>
 <p data-aos="fade-up" data-aos-delay="500">From agriculture to power generation, we adapt our precision manufacturing expertise to diverse industrial requirements.</p>
-<div className='center' data-aos="fade-up" data-aos-delay="400">
+{/* <div className='center' data-aos="fade-up" data-aos-delay="400">
   <Button link="#" classname="common_btn blue_btn" text="View All Industries"/>
-</div>
+</div> */}
   </div>
 
 

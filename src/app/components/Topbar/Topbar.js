@@ -6,21 +6,18 @@ import Image from 'next/image'
 
 // social links 
 const SocialLinkData = [
+    
     {
-        icon:"/assets/images/fb.svg",
-        link:"#"
-    },
-    {
-        icon:"/assets/images/x.svg",
+        icon:"/assets/images/yt.svg",
         link:"#"
     },
     {
         icon:"/assets/images/insta.svg",
-        link:"#"
+        link:"https://www.linkedin.com/company/precision-machine-&-auto-components---india"
     },
     {
         icon:"/assets/images/yt.svg",
-        link:"#"
+        link:"mailto:marketing@pmacindia.com"
     },
 ]
 
@@ -28,11 +25,11 @@ const SocialLinkData = [
 const TopLinks = [
      {
         text:"Careers",
-        link:"#"
+        link:"/careers"
     },
     {
         text:"Feedbacks",
-        link:"#"
+        link:"/feedback"
     },
 ]
 

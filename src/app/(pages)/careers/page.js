@@ -10,23 +10,23 @@ import CareerForm from '@/app/components/UI/Forms/CareerForm';
 const expCards = [
   {
     icon:"/assets/images/exp1.svg",
-    title:"Lorem ipsum dolor sit amet consectetur",
-    content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    title:"Career Growth",
+    content:"Clear progression paths and continuous learning opportunities to help you build your skills and your career.",
   },
   {
     icon:"/assets/images/exp1.svg",
-    title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    title:"Health & Wellness",
+        content:"Comprehensive health insurance and wellness programmes that support you and your wellbeing.",
   },
   {
     icon:"/assets/images/exp1.svg",
-    title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    title:"Team Culture",
+        content:"A collaborative environment where ideas are shared, and regular team events bring people together.",
   },
   {
     icon:"/assets/images/exp1.svg",
-    title:"Lorem ipsum dolor sit amet consectetur",
-        content:"Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed",
+    title:"Recognition",
+        content:"Performance bonuses and employee recognition programmes that reward commitment and results.",
   },
   
 ]
@@ -110,9 +110,9 @@ export default function page() {
     <div className={`container ${style.container}`}>
      
 <div className={`content top_heading left ${style.content} ${style.top_heading}`}>
-    <h1 className='common_heading white'>Lorem ipsum dolor amet consectetur.</h1>
-    <p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
-    <Button link='#' classname="common_btn white_btn" text="Explore Opportunities" />
+    <h1 className='common_heading white'>Build Your Career With Precision</h1>
+    <p className='white'>At PMAC, we empower our people to grow, innovate and make a difference. Join a team of passionate engineers and innovators shaping the future of manufacturing, backed by more than five decades of engineering experience.</p>
+    <Button link='#' classname="common_btn white_btn" text="Explore Openings" />
 </div>
     </div>
   </section>
@@ -121,8 +121,9 @@ export default function page() {
   <section className={`common_section ${style.split_section}`}>
     <div className={`container ${style.container}`}>
         <div className={`top_heading left ${style.content}`}>
-            <h2 className='common_heading blue'>Life @ PMAC</h2>
-            <p>Lorem ipsum dolor sit amet consectetur. Malesuada integer morbi ullamcorper quam quis lacus risus. Cursus condimentum diam condimentum dignissim ac aliquam cursus. Pellentesque adipiscing pretium elit arcu viverra at varius in augue. Ac facilisis pharetra risus vulputate eget quis nisl. Molestie suscipit commodo dolor ultrices. Et elementum tortor feugiat arcu congue. Purus blandit nibh consequat ut. Semper sagittis purus amet vulputate at tristique ullamcorper. In purus pretium at risus morbi ut interdum. Quis nibh auctor tempus adipiscing.</p>
+            <h2 className='common_heading blue'>Where Engineering Talent Grows</h2>
+            <p>Since 1974, PMAC has grown through the skill, dedication and curiosity of its people. Every component we deliver reflects the work of engineers, machinists, quality specialists and support teams who take pride in getting things right. We encourage every team member to perform to their potential, learn new skills and take on new challenges, in a supportive environment where everyone has an equal chance to learn, grow and advance.
+</p>
 
         </div>
         <div className={style.image}>
@@ -135,8 +136,8 @@ export default function page() {
   <section className={`common_section_inner black_bg ${style.experience_section}`}>
     <div className={`container section_container ${style.container}`}>
       <div className={`top_heading center ${style.top_heading}`}>
-        <h2 className='common_heading white'>Lorem ipsum dolor sit amet consectetur.</h2>
-        <p className='white'>Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum. Sit lorem nulla amet non arcu posuere feugiat quis praesent.</p>
+        <h2 className='common_heading white'>Why Build Your Career At PMAC</h2>
+        <p className='white'>We believe precision starts with people. That's why we invest in our team's growth, wellbeing and success, so everyone at PMAC can do their best work and build a rewarding career with us.</p>
       </div>
       <div className={style.cards}>
 {expCards.map((item,i)=>(
@@ -155,8 +156,8 @@ export default function page() {
     <section className={`common_section ${style.jobs_section}`}>
         <div className={`container section_container ${style.container}`}>
             <div className={`top_heading center`}>
-                <h2 className='common_heading blue'>Lorem ipsum dolor sit amet consectetur.</h2>
-                <p>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque urna morbi ultrices erat. Sit elementum nunc sed tempor ac</p>
+                <h2 className='common_heading blue'>Current Openings</h2>
+                <p>Explore opportunities across engineering, manufacturing, quality and more. If you are driven by precision and ready to grow with us, we'd like to hear from you.</p>
             </div>
 
 <div className={style.cards}>
@@ -182,8 +183,8 @@ export default function page() {
 <section className={`common_section blue_bg ${style.business_section}`}>
     <div className={`container ${style.container}`}>
 <div className={`top_heading left ${style.content}`}>
-<h2 className='common_heading white'>Lorem ipsum dolor consectetur.</h2>
-<p className='white'>Lorem ipsum dolor sit amet consectetur. Mauris eu sed sed nam bibendum.</p>
+<h2 className='common_heading white'>Didn't Find The Right Role?</h2>
+<p className='white'>We don't have any open positions right now, but we're always looking for talented people who share our passion for precision and engineering. Share your details and upload your resume using the form below, and our team will get in touch when a suitable opportunity comes up.</p>
 <div className={style.image}>
     <Image src="/assets/images/jobs-img.png" width={719} height={636} alt=''/>
         <Image className={style.light} src="/assets/images/light.svg" width={520} height={450} alt=''/>

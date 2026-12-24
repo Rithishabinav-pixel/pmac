@@ -76,8 +76,8 @@ export default function page() {
     <div className={`container ${style.container}`}>
      
 <div className={`content top_heading left ${style.content} ${style.top_heading}`}>
-    <h1 className='common_heading white'>Lorem ipsum dolor amet consectetur.</h1>
-    <p className='white'>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.</p>
+    <h1 className='common_heading white'>Let's Build Precision Together</h1>
+    <p className='white'>Whether you have a component requirement, a drawing to discuss or a question about our capabilities, our team is ready to help. Get in touch, and let's find the right manufacturing solution for your needs.</p>
 </div>
     </div>
   </section>
@@ -86,8 +86,8 @@ export default function page() {
 <section className={`common_section ${style.contact_section}`}>
     <div className={`container ${style.container}`}>
         <div className={`${style.content} top_heading left`}>
-            <h2 className='common_heading blue'>Lorem ipsum dolor sit amit</h2>
-            <p>Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci a. Mi metus urna scelerisque aenean. Neque</p>
+            <h2 className='common_heading blue'>Get In Touch With Our Team</h2>
+            <p>Reach out to discuss your requirements, request a quote or learn more about how PMAC can support your business. Share your drawing or specification, and our team will work with you to understand the application and recommend the right approach.</p>
 
 <div className={style.actions}>
     <Image src="/assets/images/sms.svg" width={32} height={32} alt=''/>
