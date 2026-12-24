@@ -132,55 +132,55 @@ const IndustriesData = [
    {
     image:"/assets/images/ind2.png",
     text:"Compressors",
-    link:"/product-segment/compressors"
+    link:"/product-segment/compressor-industry"
 
   },
    
    {
     image:"/assets/images/ind3.png",
     text:"Earthmoving",
-    link:"/product-segment/earthmoving"
+    link:"/product-segment/earthmoving-industry"
   },
    {
     image:"/assets/images/ind4.png",
     text:"Elevators & Construction",
-    link:"/product-segment/elevators-construction"
+    link:"/product-segment/elevators-construction-industry"
   },
   {
     image:"/assets/images/ind5.png",
     text:"Locomotive",
-    link:"/product-segment/locomotive"
+    link:"/product-segment/locomotive-industry"
   },
   {
     image:"/assets/images/ind5.png",
     text:"Shipping & Marine",
-    link:"/product-segment/shipping-marine"
+    link:"/product-segment/shipping-marine-industry"
   },
    {
     image:"/assets/images/ind1.png",
     text:"Off-Road",
-    link:"/product-segment/off-road"
+    link:"/product-segment/off-road-industry"
   },
    {
     image:"/assets/images/ind2.png",
     text:"On-Road",
-    link:"/product-segment/on-road"
+    link:"/product-segment/on-road-industry"
   },
    
    {
     image:"/assets/images/ind3.png",
     text:"Oil & Gas",
-    link:"/product-segment/oil-gas"
+    link:"/product-segment/oil-gas-industry"
   },
    {
     image:"/assets/images/ind4.png",
     text:"Plastic Injection & Moulding",
-    link:"/product-segment/plastic-injection-moulding"
+    link:"/product-segment/plastic-injection-moulding-industry"
   },
   {
     image:"/assets/images/ind5.png",
     text:"Power Generation & General Engineering",
-    link:"/product-segment/power-generation-general-engineering"
+    link:"/product-segment/power-generation-general-engineering-industry"
   },
 ]
 
@@ -570,8 +570,8 @@ export default function page() {
   <div className={style.left}>
     <h3 className='blue'>Looking for the Right Capability for Your Requirement?</h3>
      <div className={style.buttons}>
-            <Button link="#" classname="common_btn blue_btn" text='Discuss Your Requirement' />
-            <Button link="#" classname="common_btn blue_stroked_btn" text="Explore Our Capabilities"/>
+            <Button link="/contact" classname="common_btn blue_btn" text='Discuss Your Requirement' />
+            <Button link="/capabilities" classname="common_btn blue_stroked_btn" text="Explore Our Capabilities"/>
           </div>
   </div>
 
@@ -597,7 +597,7 @@ export default function page() {
  <div className={`top_heading left`}>
 <h2 className='common_heading white'>Where Engineering Meets Execution</h2>
 <p className='white'>Our manufacturing ecosystem brings together modern infrastructure, precision machinery, specialised processes and quality control to take complex component requirements from production through inspection and delivery.</p>
-  <Button link="#" classname="common_btn white_btn" text="Explore Manufacturing"/>
+  <Button link="/infrastructure" classname="common_btn white_btn" text="Explore Manufacturing"/>
   </div>
 
   <div className={style.image}>
@@ -670,9 +670,9 @@ export default function page() {
   <div className={`top_heading center`}>
 
 
-<h2 className='common_heading blue'>More Than Precision. A Complete Approach.</h2>
+<h2 className='common_heading blue'>More Than Precision. <br></br>A Complete Approach.</h2>
 <p>Complex components need more than machining capability. They need engineering understanding, manufacturing depth, quality control and the ability to stay with the requirement from its first stage to the finished component. That is where PMAC brings its experience, capabilities and evolving technology together.</p>
-  <Button link="#" classname="common_btn blue_btn" text="Know More"/>
+  <Button link="/about-us" classname="common_btn blue_btn" text="Know More"/>
   </div>
 
 
