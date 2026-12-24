@@ -480,9 +480,10 @@ export default function page() {
     <div className={`container ${style.container} section_container`}>
         <div className={`${style.content} top_heading left`}>
             <h2 className='common_heading blue'>
-                Digital Quality, Backed By Precise Measurement
+            Digital Quality, Backed By Precise Measurement
             </h2>
             <p>PMAC's Digital Quality Management System (DQMS) brings a structured, digital approach to quality management. It keeps processes consistent, strengthens quality control and gives better visibility across manufacturing operations. Our NABL-accredited Metrology Lab supports it with advanced Coordinate Measuring Machines (CMM), in-house calibration and Millipore testing. Together they make sure every component is checked for precision at every stage, from production to final inspection.</p>
+            <Image src="/assets/images/business_badge.png" width={73} height={87} alt=''/>
         </div>
         {mobile && 
         <Image className={style.mobileImg} src="/assets/images/digital-quality-bg.png" width={1055} height={792} alt=''/>
@@ -494,7 +495,7 @@ export default function page() {
 
 
 {/* business section  */}
-<section className={`common_section_inner blue_bg ${style.business_section}`}>
+{/* <section className={`common_section_inner blue_bg ${style.business_section}`}>
     <div className={`container ${style.container}`}>
 <div className={`top_heading left ${style.content}`}>
 <Image src="/assets/images/business_badge.png" width={73} height={87} alt=''/>
@@ -507,7 +508,7 @@ export default function page() {
 
 </div>
     </div>
-</section>
+</section> */}
 
    </>
   )

@@ -153,7 +153,7 @@ export default function page() {
   
 
   {/* legacy section  */}
-  <section className={`common_section ${style.legacy_section}`}>
+  <section id="company-overview" className={`common_section ${style.legacy_section}`}>
     <div className={`container ${style.container}`}>
 
 <div className={style.left}>
@@ -200,7 +200,7 @@ export default function page() {
 
   {/* mission/vision */}
 
-  <section className={`common_section ${style.misVis_section}`}>
+  <section id="vision-mission" className={`common_section ${style.misVis_section}`}>
     <div className={`container ${style.container}`}>
       <div className={style.card}>
         <div className={style.wrap}>
@@ -243,7 +243,7 @@ export default function page() {
   
 
   {/* legacy making  */}
-  <section className={`common_section ${style.making_section}`}>
+  <section id="milestones" className={`common_section ${style.making_section}`}>
     <div className='section_container'>
     <div className={`container  ${style.container}`}>
       <div className={`top_heading left ${style.top_heading}`}>
@@ -300,40 +300,94 @@ export default function page() {
 
 
   {/* leaders  */}
-  <section className={`common_section blue_bg ${style.leader_section}`}>
+  <section id="team" className={`common_section blue_bg ${style.leader_section}`}>
     <div className={`container section_container ${style.container}`}>
       <div className={`top_heading left ${style.top_heading}`}>
-<h2 className='common_heading white'>The People Behind The Beginning</h2> 
+        <h2 className='common_heading white'>The People Behind The Beginning</h2> 
+        {/* <p></p> */}
       </div>
 
-<div className={style.cards}>
-  <div className={style.card}>
-    <div className={style.image}>
-      <Image src="/assets/images/balasubramanian.png" width={330} height={399} alt=''/>
-    </div>
-    <div className={style.content}>
-      <div className={style.info}>
-        <h3 className={`blue ${style.name}`}>Mr. K. Balasubramanian</h3>
-        <p className='blue'>Founder & Chairman</p>
-      </div>
-      <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
-    </div>
-  </div>
+    <div className={style.cards}>
 
-   <div className={style.card}>
-    <div className={style.image}>
-      <Image src="/assets/images/karthik.png" width={330} height={399} alt=''/>
-    </div>
-    <div className={style.content}>
-      <div className={style.info}>
-        <h3 className={`blue ${style.name}`}>Mr. B. Karthik</h3>
-        <p className='blue'>Executive Director, PMAC</p>
-      </div>
-      <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
-    </div>
-  </div>
+          <div className={style.people_crds}>
 
-</div>
+            <div className={style.people_crd_one}>
+
+              <div>
+
+                <h4>Mr. B. Karthik</h4>
+                <span>Executive Director, PMAC</span>
+
+                <p>With a mechanical engineering background and specialised CNC machining training from CIPET Hyderabad, B. Karthik joined PMAC in 2005. His focus on technical capability, capacity building and quality has played an important role in PMAC's evolution into advanced precision machining.</p>
+
+                <div className={style.arr_img}>
+    
+                  <Image src="/assets/images/left-img.svg" width={228} height={90} alt=""/>
+
+                </div>
+
+
+              </div>
+
+            </div>
+            <div className={style.people_crd_two}>
+
+                <Image src="/assets/images/people-img.webp" width={449} height={638} alt="" className={style.img_responsive}/>
+            
+            </div>
+             <div className={style.people_crd_three}>
+
+                <div>
+
+                    <div className={style.arr_img}>
+                      
+                      <Image src="/assets/images/right-img.svg" width={148} height={78} alt=""/>
+
+                    </div>
+
+                    <h4>Mr. K. Balasubramanian</h4>
+                    <span>Founder & Chairman</span>
+
+                    <p>In 1974, K. Balasubramanian started PMAC from a modest workshop in Nandambakkam with a small set of machines and a clear belief in building through engineering. His experience and entrepreneurial approach helped PMAC evolve from basic component manufacturing into increasingly complex machining and engineering solutions. Under his leadership, the business grew further into PECPL and Kaybee, building a group of enterprises on the same foundation of engineering and manufacturing excellence.</p>
+
+                </div>
+
+                
+
+                
+            
+            </div>
+
+          </div>
+
+      {/* <div className={style.card}>
+        <div className={style.image}>
+          <Image src="/assets/images/balasubramanian.png" width={330} height={399} alt=''/>
+        </div>
+        <div className={style.content}>
+          <div className={style.info}>
+            <h3 className={`blue ${style.name}`}>Mr. K. Balasubramanian</h3>
+            <p className='blue'>Founder & Chairman</p>
+          </div>
+          <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
+        </div>
+      </div>
+
+
+      <div className={style.card}>
+        <div className={style.image}>
+          <Image src="/assets/images/karthik.png" width={330} height={399} alt=''/>
+        </div>
+        <div className={style.content}>
+          <div className={style.info}>
+            <h3 className={`blue ${style.name}`}>Mr. B. Karthik</h3>
+            <p className='blue'>Executive Director, PMAC</p>
+          </div>
+          <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
+        </div>
+      </div> */}
+
+    </div>
 
     </div>
   </section>

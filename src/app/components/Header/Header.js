@@ -12,6 +12,14 @@ const NavLinks = [
   {
     label: "About us",
     link: "/about-us",
+    children: [
+      { label: "Company Overview", link: "/about-us#company-overview" },
+      { label: "Vision & Mission", link: "/about-us#vision-mission" },
+      { label: "Leadership", link: "/about-us#team" },
+      { label: "Miliestones", link: "/about-us#milestones" },
+      { label: "Awards & Accreditations", link: "/awards-and-recognition" },
+      { label: "Quality & Certificate", link: "/about-us" },
+    ],
   },
   {
     label: "Industries",
@@ -36,21 +44,21 @@ const NavLinks = [
   },
   {
     label: "Manufacturing",
-    link: "#",
+    link: "/Infrastructure",
   },
   {
     label: "Sustainability",
     link: "/sustainability",
   },
-  {
-    label: "Resources",
-    link: "#",
-    children: [
-      { label: "Blogs", link: "#" },
-      { label: "News & Events", link: "#" },
-      { label: "Faq's", link: "#" }, 
-    ],
-  },
+  // {
+  //   label: "Resources",
+  //   link: "#",
+  //   children: [
+  //     { label: "Blogs", link: "#" },
+  //     { label: "News & Events", link: "#" },
+  //     { label: "Faq's", link: "#" }, 
+  //   ],
+  // },
   {
     label: "Contact us",
     link: "/contact",
