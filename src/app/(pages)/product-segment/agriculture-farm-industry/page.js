@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision That Powers Agricultural Machinery",
     content:"Agricultural equipment operates in demanding field conditions, making component accuracy and consistency essential. PMAC machines components for tractors and farm equipment, focusing on dimensional precision, dependable fit and consistent quality.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/agriculture-farm-bg.webp",
+    mobileImage:"/assets/images/agriculture-farm-bg.webp"
 }
 
 const specs = [

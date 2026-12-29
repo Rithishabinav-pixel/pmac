@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision For Systems That Move",
     content:"PMAC supports elevator and construction equipment applications with precision-machined components manufactured to customer specifications. Our focus is dimensional accuracy, consistent quality and dependable component fit.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/elevators-bg.webp",
+    mobileImage:"/assets/images/elevators-bg.webp"
 }
 
 
@@ -22,41 +22,35 @@ const heroContent = {
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
+        image:"/assets/images/elevator-1.png",
+        productName:"NMX Body - KONE - Elevator",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
+        image:"/assets/images/elevator-2.png",
+        productName:"SGP Frame - Sicor - Elevators",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
+        image:"/assets/images/elevator-3.png",
+        productName:"RL Housing - Elevators",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
+        image:"/assets/images/elevator-4.png",
+        productName:"RL Cover - Elevators",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
+        image:"/assets/images/elevator-5.png",
+        productName:"Mr12 Gear Box - Sicor - Elevators",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
+    }, 
 ]
 
 export default function page() {
@@ -78,7 +72,7 @@ export default function page() {
                 <p>Elevator and construction systems depend on components that require accuracy, consistency and reliable fit. PMAC brings engineering expertise, advanced machining and quality verification together to manufacture components around each customer’s requirements. Our capabilities support elevator components manufacturers, elevator machinery manufacturers and construction equipment businesses with consistent, repeatable precision across demanding production requirements.</p>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/elevator.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

@@ -120,6 +120,15 @@
     position: relative;
 }
 
+.manufactureSwiper .slide .image{
+    overflow: hidden;
+}
+
+.industriesSwiper .slide img, .manufactureSwiper .slide .image img{transition:transform .4s;}
+     
+
+.manufactureSwiper .slide:hover .image img, .industriesSwiper .slide:hover img{transform:scale(1.07);}
+
 .manufactureSwiper .slide .image::before{
     position: absolute;
     left: 0;
@@ -128,6 +137,7 @@
     aspect-ratio: 3 / 0.8;
     content: '';
     background-color: white;
+    z-index: 2;
 }
 
 .manufactureSwiper .slide .image img{
@@ -299,7 +309,7 @@ max-width: 525px;
     display: flex;
     gap: 30px;
     min-width: fit-content;
-    animation: clients_marquee 30s infinite linear;
+    animation: clients_marquee 150s infinite linear;
 }
 
 .clientsMarquee_section .marqueeSingle.reverse{
@@ -309,6 +319,9 @@ max-width: 525px;
 .clientsMarquee_section .marqueeSingle:hover{
     animation-play-state: paused;
 }
+
+.partnerSwiper .slide .image img{transition: transform 0.5s ease;}
+.partnerSwiper .slide:hover .image img{transform: rotateY(360deg);}
 
 @keyframes clients_marquee {
     to{

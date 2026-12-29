@@ -156,58 +156,56 @@ const ManufactureData = [
 
 const products = [
     {
-         image:"/assets/images/horizontal-machining-centre-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+         image:"/assets/images/horizontal-machining-centre-img.webp",               
         productName:"Horizontal Machining Centre",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"1250 x 1000 mm Twin Pallet",
+        table:"5000 Kg",
     },
      {
-         image:"/assets/images/vertical-machining-centre-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+         image:"/assets/images/vertical-machining-centre-img.webp", 
         productName:"Vertical Machining Centre",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"1250 x 660 mm",
+        table:"500 Kg",      
     },
      {
-         image:"/assets/images/vertical-turning-centre-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+            image:"/assets/images/vertical-turning-centre-img.webp", 
         productName:"Vertical Turning Centre",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"5300 mm",
+        table:"500 Kg",
     },
      {
-         image:"/assets/images/vertical-turret-lathe-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+         image:"/assets/images/vertical-turret-lathe-img.webp", 
         productName:"Vertical Turret Lathe",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"2500 mm",
+        table:"10 Ton",
     },
     {
-         image:"/assets/images/horizontal-boring-milling-machine-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+         image:"/assets/images/horizontal-boring-milling-machine-img.webp", 
         productName:"Horizontal Boring and Milling Machine",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"1400mm X 1600mm double Pallet",   
+        table:"4500 Kgs",      
     },
      {
-         image:"/assets/images/radial-drilling-machines-icn.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+         image:"/assets/images/radial-drilling-machines-icn.webp", 
         productName:"Radial Drilling Machines",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"65 mm",
+        table:"1750 mm",
     },
      {
-         image:"/assets/images/grinding-machine-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+         image:"/assets/images/grinding-machine-img.webp", 
         productName:"Grinding Machine",
-        weight:"25 Kgs to 500 Kgs",
+        weight:"1800 kg",
+        table:"200 mm to 1100 mm",
     },
      {
-         image:"/assets/images/CMM-facility-img.webp",
-         content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
-        productName:"CMM Facility",
-        weight:"25 Kgs to 500 Kgs",
+         image:"/assets/images/CMM-facility-img.webp", 
+        productName:"CMM Facility", 
+        table:"4000 Kgs",
     },
     {
-      image:"/assets/images/tool-crib-img.webp",
-      content:"Lorem ipsum dolor sit amet consectetur. Pellentesque sodales neque ipsum orci Mi",
+      image:"/assets/images/tool-crib-img.webp", 
      productName:"Tool Crib",
-     weight:"25 Kgs to 500 Kgs",
+     weight:"3 x 400 Volt, 16A, 13 kw", 
  }
 ]
 
@@ -456,9 +454,9 @@ export default function page() {
 <div className={style.content}>
   {index % 3 !== 2 && 
  <h3 className='common_heading'>{item.productName}</h3> 
- }
- <p>{item.content}</p>
-<div className={style.weightLabel}> <p className={`${style.label} blue ${style.weight}`}>Weight :</p> <p className='blue'>{item.weight}</p> </div>
+ } 
+<div className={style.weightLabel}> <p className={`${style.label} blue ${style.weight}`}>Table Size :</p> <p className='blue'>{item.weight}</p> </div>
+<div className={style.weightLabel}> <p className={`${style.label} blue ${style.weight}`}>Max.Pallet Load :</p> <p className='blue'>{item.table}</p> </div>
 </div>
 
 <div className={style.image}>

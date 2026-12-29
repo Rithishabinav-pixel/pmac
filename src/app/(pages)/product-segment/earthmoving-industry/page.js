@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision For Heavy-Duty Performance",
     content:"Earthmoving equipment relies on large, complex components that must meet demanding requirements for strength, dimensional accuracy and fit. PMAC applies its machining experience and specialised capabilities to support the manufacture of components for heavy-duty equipment.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/earthmoving-bg.webp",
+    mobileImage:"/assets/images/earthmoving-bg.webp"
 }
 
 const specs = [
@@ -40,41 +40,29 @@ const specs = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
+        image:"/assets/images/earthmoving-1.png",
+        productName:"Slider Frame",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
+        image:"/assets/images/earthmoving-2.png",
+        productName:"Swing Frame",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
+        image:"/assets/images/earthmoving-3.png",
+        productName:"Cap",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
+        image:"/assets/images/earthmoving-4.png",
+        productName:"King Post",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
+    }, 
 ]
 
 export default function page() {
@@ -98,7 +86,7 @@ export default function page() {
             <ProductStats specs={specs}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/jcb.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

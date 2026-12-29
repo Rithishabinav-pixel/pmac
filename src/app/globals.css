@@ -222,7 +222,7 @@ line-height: 64px;
 .top_heading.center,
 .top_heading.left{
   flex-direction: column;
-  gap: 16px;
+  gap: 25px;
   width: 100%;
   max-width: 890px;
 }

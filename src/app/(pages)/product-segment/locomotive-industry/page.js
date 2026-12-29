@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision That Keeps Rail Moving",
     content:"Locomotive and rail applications require components that maintain dimensional accuracy under heavy loads and long service conditions. PMAC applies its machining experience and inspection capabilities to the manufacture of critical rail components.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/locomotive-bg.webp",
+    mobileImage:"/assets/images/locomotive-bg.webp"
 }
 
 const specs = [
@@ -45,41 +45,35 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
+        image:"/assets/images/locomotive-1.png",
+        productName:"Canon Tube - Medha - Locomotive",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
+        image:"/assets/images/locomotive-2.png",
+        productName:"Stator Housing",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
+        image:"/assets/images/locomotive-3.png",
+        productName:"Canon Tube",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
+        image:"/assets/images/locomotive-4.png",
+        productName:"Gear Box Housing - Medha - Locomotive",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
+        image:"/assets/images/locomotive-5.png",
+        productName:"Motor Housing- Medha- Locomotive",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
+    }, 
 ]
 
 export default function page() {
@@ -105,7 +99,7 @@ export default function page() {
                 <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/locomotive-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

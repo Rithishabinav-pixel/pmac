@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision Built For Rough Terrain",
     content:"Off-highway equipment operates under heavy loads, vibration and demanding duty cycles. PMAC machines components for these applications, focusing on dimensional accuracy, consistent quality and dependable fit.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/off-road-bg.webp",
+    mobileImage:"/assets/images/off-road-bg.webp"
 }
 
 const specs = [
@@ -45,41 +45,197 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
+        image:"/assets/images/off-road-1.png",
+        productName:"TC Housing",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
+    }, 
+    {
+        image:"/assets/images/off-road-2.png",
+        productName:"Steering Box",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
+    }, 
+    {
+        image:"/assets/images/off-road-3.png",
+        productName:"Steering Arm",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
+    }, 
+    {
+        image:"/assets/images/off-road-4.png",
+        productName:"Piston",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
+    }, 
+    {
+        image:"/assets/images/off-road-5.png",
+        productName:"Piston Housing",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
+    }, 
+    {
+        image:"/assets/images/off-road-6.png",
+        productName:"Spindle",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
+    }, 
+    {
+        image:"/assets/images/off-road-7.png",
+        productName:"L - Spindle",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-8.png",
+        productName:"Gearbox",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-9.png",
+        productName:"Gear Box Cover",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-10.png",
+        productName:"Banjo",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-11.png",
+        productName:"Cover",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-12.png",
+        productName:"Cover",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-13.png",
+        productName:"Backplate",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-14.png",
+        productName:"Axle",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-15.png",
+        productName:"Spindle",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-16.png",
+        productName:"Horse Collor",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-17.png",
+        productName:"Horse Collor",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-18.png",
+        productName:"A - Frame",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-19.png",
+        productName:"H Frame - CAT - Off Road",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-20.png",
+        productName:"A Frame- CAT- Off Raod",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-21.png",
+        productName:"Horse Collor",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-22.png",
+        productName:"Torque Convertor - CAT - Truck",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-23.png",
+        productName:"Rear Support - CAT - Off Road",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-24.png",
+        productName:"H Frame- CAT - Off Road",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-25.png",
+        productName:"Retainer - CAT",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-26.png",
+        productName:"A - Frame",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-27.png",
+        productName:"Ring - CAT",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-28.png",
+        productName:"Cage Bearing - CAT",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-29.png",
+        productName:"Banjo",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },  
+    {
+        image:"/assets/images/off-road-30.png",
+        productName:"Axle",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
+    {
+        image:"/assets/images/off-road-31.png",
+        productName:"Housing Diff- CAT",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },  
+    {
+        image:"/assets/images/off-road-32.png",
+        productName:"Yoke - Off Road - CAT",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    }, 
 ]
 
 export default function page() {
@@ -105,7 +261,7 @@ export default function page() {
                 <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/offroad-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision That Keeps Fleets Moving",
     content:"Commercial vehicle applications require components manufactured to consistent dimensions and quality standards, often across repeat production volumes. PMAC brings machining experience and process discipline to the manufacture of components for on-road vehicles.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/on-bg.webp",
+    mobileImage:"/assets/images/on-bg.webp"
 }
 
 const specs = [
@@ -45,37 +45,73 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
+        image:"/assets/images/on-road-1.png",
         productName:"Case Transmission",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
+        image:"/assets/images/on-road-2.png",
         productName:"Centre Housing",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
+        image:"/assets/images/on-road-3.png",
         productName:"Multispeed Gearbox",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-axle.png",
+        image:"/assets/images/on-road-4.png",
         productName:"Front Axle",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/hydraulic-lift-cover.png",
+        image:"/assets/images/on-road-5.png",
         productName:"Hydraulic Lift Cover",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-engine-support.png",
+        image:"/assets/images/on-road-6.png",
+        productName:"Front Engine Support",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },
+    {
+        image:"/assets/images/on-road-7.png",
+        productName:"Engine Block",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },
+     {
+        image:"/assets/images/on-road-8.png",
+        productName:"Engine Head",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },
+     {
+        image:"/assets/images/on-road-9.png",
+        productName:"Multispeed Gearbox",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },
+     {
+        image:"/assets/images/on-road-10.png",
+        productName:"Front Axle",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },
+     {
+        image:"/assets/images/on-road-11.png",
+        productName:"Hydraulic Lift Cover",
+        weight:"25 Kgs to 500 Kgs",
+        material:"Cast Iron"
+    },
+     {
+        image:"/assets/images/on-road-12.png",
         productName:"Front Engine Support",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
@@ -105,7 +141,7 @@ export default function page() {
                 <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/on-road-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

@@ -83,25 +83,35 @@ const ManufactureData = [
 
 const PartnerData = [
   {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/safety.svg",
     title:"Safety First",
     content:"We conduct HSE awareness workshops, machinery and PPE training, weekly safety briefings and safety drills to strengthen safety awareness across our workplace."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/environment.svg",
     title:"Environmental Responsibility",
     content:"We continue to work towards reducing our carbon footprint and adopting greener practices, including renewable energy initiatives across our operations."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/quality.svg",
     title:"Responsible Quality",
     content:"We maintain quality control and documentation across the manufacturing journey, supporting consistent processes from raw-material acquisition through shipment and delivery."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/responsibility.svg",
     title:"Responsible Business Practices",
     content:"Please provide details of PMAC's governance, ethical business, compliance or responsible-supply-chain practices to complete this section."
   }, 
+    {
+    icon:"/assets/images/environment.svg",
+    title:"Environmental Responsibility",
+    content:"We continue to work towards reducing our carbon footprint and adopting greener practices, including renewable energy initiatives across our operations."
+  },
+    {
+    icon:"/assets/images/quality.svg",
+    title:"Responsible Quality",
+    content:"We maintain quality control and documentation across the manufacturing journey, supporting consistent processes from raw-material acquisition through shipment and delivery."
+  },
     
 ]
 

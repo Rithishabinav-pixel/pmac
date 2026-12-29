@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision Built For Critical Compression",
     content:"Compressor performance depends on components manufactured to precise dimensions and consistent specifications. PMAC brings decades of machining experience and large-component manufacturing capability to demanding compressor applications.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/compressor-bg.webp",
+    mobileImage:"/assets/images/compressor-bg.webp"
 }
 
 const specs = [
@@ -88,7 +88,7 @@ export default function page() {
             <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/compressor-cabinet-img.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/compressor-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

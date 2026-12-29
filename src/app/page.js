@@ -395,9 +395,11 @@ export default function page() {
 <Image src="/assets/images/business_img.svg" width={641} height={471} alt=''/>
   </div>
 
-   <div className={style.right} data-aos="fade-left" data-aos-delay="200">
+   <div className={style.right}>
+    <div className={style.imageContainer} data-aos="zoom-out" data-aos-delay="400">
 <Image src="/assets/images/business-group.svg" width={641} height={471} alt=''/>
-<div className={style.content}>
+</div>
+<div className={style.content} data-aos="fade-left" data-aos-delay="200">
   <p>Since 1974, PMAC has evolved from a modest machining workshop into a precision manufacturing enterprise built around complex engineering requirements. With over five decades of experience, we combine engineering expertise, advanced manufacturing capabilities and quality-focused processes to deliver precision components across diverse industries. </p>
   <p>From understanding the initial requirement to machining, inspection and final delivery, we bring an end-to-end approach that helps customers simplify complexity and build with confidence.
  </p>
@@ -669,7 +671,6 @@ export default function page() {
 <div className={`container`}>
   <div className={`top_heading center`}>
 
-
 <h2 className='common_heading blue'>More Than Precision. <br></br>A Complete Approach.</h2>
 <p>Complex components need more than machining capability. They need engineering understanding, manufacturing depth, quality control and the ability to stay with the requirement from its first stage to the finished component. That is where PMAC brings its experience, capabilities and evolving technology together.</p>
   <Button link="/about-us" classname="common_btn blue_btn" text="Know More"/>
@@ -721,7 +722,7 @@ export default function page() {
 </div>
 
           
-        </SwiperSlide>
+</SwiperSlide>
 ))}
 
       

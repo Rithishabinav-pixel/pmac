@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision Built For Life At Sea",
     content:"Marine equipment has to perform far from shore, where a component failure is costly and hard to fix. PMAC brings decades of machining experience and close dimensional control to components built for demanding marine duty.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/shipping-marine-bg.webp",
+    mobileImage:"/assets/images/shipping-marine-bg.webp"
 }
 
 const specs = [
@@ -45,41 +45,11 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
+        image:"/assets/images/shipping-1.png",
+        productName:"Engine Foundation",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
+    }, 
 ]
 
 export default function page() {
@@ -105,7 +75,7 @@ export default function page() {
                 <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/shipping-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

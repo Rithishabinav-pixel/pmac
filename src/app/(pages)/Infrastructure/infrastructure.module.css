@@ -398,18 +398,19 @@ width: 80%;
 
 .manufactureSwiper .slide div.weightLabel{
     gap: 4px;
+    margin: 6px 0px;
 }
 
 
 .manufactureSwiper .slide div.weightLabel p.label{
     position: relative;
-    padding-left: 32px;
+    padding-left: 40px;
 }
 
 .manufactureSwiper .slide div.weightLabel p.label::before{
     position: absolute;
     content: '';
-    width: 24px;
+    width: 32px;
     height: auto;
     aspect-ratio: 1 / 1;
     background-size: 100%;
@@ -418,7 +419,7 @@ width: 80%;
 }
 
 .manufactureSwiper .slide div.weightLabel p.weight::before{
-    background-image: url(/assets/images/weight-label.svg);
+    background-image: url(/assets/images/load.png);
 }
 
 .digital_section {

@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision For Critical Energy Applications",
     content:"Oil and gas equipment operates in demanding conditions where dimensional accuracy, material integrity and documented quality are essential. PMAC brings machining experience and quality-control processes to critical energy-sector components.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/oil-gas-bg.webp",
+    mobileImage:"/assets/images/oil-gas-bg.webp"
 }
 
 const specs = [
@@ -45,38 +45,38 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
+        image:"/assets/images/oil-gas-1.png",
         productName:"Case Transmission",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
+        image:"/assets/images/oil-gas-2.png",
+        productName:"Housing Ring",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
+        image:"/assets/images/oil-gas-3.png",
+        productName:"Forged Body",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
+        image:"/assets/images/oil-gas-4.png",
+        productName:"Seat Ring",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
+        image:"/assets/images/oil-gas-5.png",
+        productName:"Valve Body",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
+        image:"/assets/images/oil-gas-6.png",
+        productName:"Valve Body",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
@@ -105,7 +105,7 @@ export default function page() {
                 <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/oil-gas-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

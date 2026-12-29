@@ -93,57 +93,53 @@ const products = [
 
 const valueCards = [
     {
-        title:"Cast Component Machining",
-        content:"Decades of experience solving demanding machining requirements."
+        title:"Cast Iron Components",
+        content:"Manufacturing expertise supporting durable industrial components across multiple applications."
     },
     {
-        title:"Cast Component Machining",
-        content:"Decades of experience solving demanding machining requirements."
+        title:"Ductile Iron Components",
+        content:"Machining solutions for components requiring strength, reliability and performance."
     },
     {
-        title:"Cast Component Machining",
-        content:"Decades of experience solving demanding machining requirements."
+        title:"Large Cast Components",
+        content:"Capabilities supporting complex and large-scale industrial component requirements."
     },
     {
-        title:"Cast Component Machining",
-        content:"Decades of experience solving demanding machining requirements."
-    },
-    {
-        title:"Cast Component Machining",
-        content:"Decades of experience solving demanding machining requirements."
-    }
+        title:"Critical Cast Components",
+        content:"Precision machining expertise for components where quality and reliability are essential."
+    } 
 ]
 
 
 const partnerData = [
   {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/capi-1.png",
     title:"Grinding",
     content:"Supporting requirements where finishing accuracy and surface quality are critical."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/capi-2.png",
     title:"Honing",
     content:"Enhancing precision and surface characteristics for specific applications."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/capi-3.png",
     title:"Special-purpose Machines",
     content:"Additional machining solutions developed around specific component requirements."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/capi-4.png",
     title:"Washing",
     content:"Supporting component cleanliness and readiness before delivery or further processing."
   },
     {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/capi-5.png",
     title:"Surface Finishing & Treatment",
     content:"Supporting additional component requirements where applicable."
   },
     
    {
-    icon:"/assets/images/partner.svg",
+    icon:"/assets/images/capi-6.png",
     title:"Assembly & Value Addition",
     content:"Providing additional manufacturing support based on customer requirements."
   }, 

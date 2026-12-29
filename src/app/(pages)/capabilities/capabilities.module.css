@@ -207,9 +207,9 @@
 }
 
 .value_section .container .cards{
-    margin: auto;
-    width: 950px;
-    aspect-ratio: 950 / 670;
+    margin: 130px auto 0px;
+    width: 630px;
+    aspect-ratio: 630 / 524;
     height: auto;
     position: relative;
 }
@@ -231,9 +231,7 @@
     background: linear-gradient(to bottom,#22478C,transparent);
 left: 50%;
 transform: translateX(-50%);
-    max-width: 343px;
-     text-align: center;
-    align-items: center;
+    max-width: 315px;  
 }
 
 .value_section .container .cards .card:not(:first-child){
@@ -241,40 +239,44 @@ transform: translateX(-50%);
     text-align: left;
 }
 
+.value_section .container .cards .card:nth-of-type(1){
+    left: 5%;
+}
+
 .value_section .container .cards .card:nth-of-type(2){
-    left: 10%;
+    right: -19%;
 }
 
 .value_section .container .cards .card:nth-of-type(3){
-    right: 10%;
+    left: -45%;
+}
+
+
+.value_section .container .cards .card:nth-of-type(1),
+.value_section .container .cards .card:nth-of-type(3){
+    background: linear-gradient(to right,#22478C,transparent);
 }
 
 
 .value_section .container .cards .card:nth-of-type(2),
 .value_section .container .cards .card:nth-of-type(4){
-    background: linear-gradient(to right,#22478C,transparent);
-}
-
-
-.value_section .container .cards .card:nth-of-type(3),
-.value_section .container .cards .card:nth-of-type(5){
     background: linear-gradient(to left,#22478C,transparent);
 }
 
-.value_section .container .cards .card:nth-of-type(2),
-.value_section .container .cards .card:nth-of-type(3){
-    top: 22%;
-    max-width: 234px;
+.value_section .container .cards .card:nth-of-type(1),
+.value_section .container .cards .card:nth-of-type(2){
+    top: -20%;
+    max-width: 290px;
 }
 
-.value_section .container .cards .card:nth-of-type(4),
-.value_section .container .cards .card:nth-of-type(5){
-    max-width: 249px;
-    top: 54%;
+.value_section .container .cards .card:nth-of-type(3),
+.value_section .container .cards .card:nth-of-type(4){
+    max-width: 350px;
+    top:20%;
 }
 
-.value_section .container .cards .card:nth-of-type(5){
-    right: 0;
+.value_section .container .cards .card:nth-of-type(4){
+    right: -45%;
 }
 
 .partnerSection .slide{
@@ -411,6 +413,12 @@ width: 80%;
 
 /* tablet  */
 @media screen and (max-width:1200px) {
+    
+    .value_section .container .cards{ 
+    aspect-ratio: auto;
+    height: auto; 
+    margin: 0px auto;
+}
  section:global(.no_padding_bottom).value_section{
     padding-bottom: 50px;
  }

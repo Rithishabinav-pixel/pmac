@@ -13,8 +13,8 @@ import ProductStats from '../ProductStats';
 const heroContent = {
     title:"Precision That Shapes Every Moulding",
     content:"Plastic injection moulding machines rely on large components manufactured with accurate, controlled dimensions. PMAC applies its large-component machining capabilities to structural and functional parts for moulding equipment.",
-    bgImage:"/assets/images/agriculture-farm-bg.png",
-    mobileImage:"/assets/images/agriculture-farm-bg.png"
+    bgImage:"/assets/images/injection.webp",
+    mobileImage:"/assets/images/injection.webp"
 }
 
 const specs = [
@@ -45,41 +45,23 @@ const mates = [
 
 const products = [
     {
-        image:"/assets/images/case-transmission.png",
-        productName:"Case Transmission",
+        image:"/assets/images/injection-1.png",
+        productName:"End Platen- Shibaura- Plastic injection Moulding",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/centre-housing.png",
-        productName:"Centre Housing",
+        image:"/assets/images/injection-2.png",
+        productName:"Platen - Shibaura - Plastic & Injection",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
     },
      {
-        image:"/assets/images/multispeed-gearbox.png",
-        productName:"Multispeed Gearbox",
+        image:"/assets/images/injection-3.png",
+        productName:"Ram Cylinder- Milacron- Plastic Injection Moulding",
         weight:"25 Kgs to 500 Kgs",
         material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-axle.png",
-        productName:"Front Axle",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/hydraulic-lift-cover.png",
-        productName:"Hydraulic Lift Cover",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
-     {
-        image:"/assets/images/front-engine-support.png",
-        productName:"Front Engine Support",
-        weight:"25 Kgs to 500 Kgs",
-        material:"Cast Iron"
-    },
+    }, 
 ]
 
 export default function page() {
@@ -105,7 +87,7 @@ export default function page() {
                 <ProductStats specs={mates}/>
             </div>
             <div className={style.image}>
-                <Image src="/assets/images/truck.svg" width={682} height={540} alt=''/>
+                <Image src="/assets/images/injection-moulding-outline.svg" width={682} height={540} alt=''/>
             </div>
         </div>
     </section>

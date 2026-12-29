@@ -8,7 +8,7 @@ import Image from 'next/image'
 const SocialLinkData = [
     
     {
-        icon:"/assets/images/yt.svg",
+        icon:"/assets/images/link.svg",
         link:"#"
     },
     {
@@ -16,7 +16,7 @@ const SocialLinkData = [
         link:"https://www.linkedin.com/company/precision-machine-&-auto-components---india"
     },
     {
-        icon:"/assets/images/yt.svg",
+        icon:"/assets/images/mal.svg",
         link:"mailto:marketing@pmacindia.com"
     },
 ]
