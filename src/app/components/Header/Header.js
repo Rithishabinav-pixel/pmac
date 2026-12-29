@@ -13,7 +13,7 @@ const NavLinks = [
     label: "About us",
     link: "/about-us",
     children: [
-      { label: "Company Overview", link: "/about-us#company-overview" },
+      { label: "Company Overview", link: "/about-us" },
       { label: "Vision & Mission", link: "/about-us#vision-mission" },
       { label: "Leadership", link: "/about-us#team" },
       { label: "Miliestones", link: "/about-us#milestones" },

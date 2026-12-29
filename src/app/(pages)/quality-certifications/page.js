@@ -11,19 +11,19 @@ const certifications = [
     icon:"/assets/images/cert-icon.svg",
     number:"ISO 9001:2015",
     validity:"21 May 2025 – 20 May 2028",
-    asset:"/"
+    asset:"/assets/downloads/cert-1.pdf"
   },
   {
     icon:"/assets/images/cert-icon.svg",
     number:"ISO 14001:2015",
     validity:"21 May 2025 – 20 May 2028",
-    asset:"/"
+    asset:"/assets/downloads/cert-2.pdf"
   },
   {
     icon:"/assets/images/cert-icon.svg",
     number:"ISO 45001:2018",
     validity:"21 May 2025 – 20 May 2028",
-    asset:"/"
+    asset:"/assets/downloads/cert-3.pdf"
   },
 ]
 

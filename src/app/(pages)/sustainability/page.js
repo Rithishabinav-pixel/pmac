@@ -388,7 +388,7 @@ export default function page() {
 
 
 {/* strengthen section  */}
-<section className={`common_section_inner blue_bg ${style.strengthen_section}`}>
+{/* <section className={`common_section_inner blue_bg ${style.strengthen_section}`}>
 <div className={`container section_container ${style.container}`}>
     <div className={`top_heading center ${style.top_heading}`}>
         <h2 className='white common_heading'>Standards That Strengthen Responsible Operations</h2>
@@ -410,7 +410,7 @@ export default function page() {
     </div>
 
 </div>
-</section>
+</section> */}
 
 
    </>

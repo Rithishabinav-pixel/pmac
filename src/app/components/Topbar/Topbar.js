@@ -12,7 +12,7 @@ const SocialLinkData = [
         link:"#"
     },
     {
-        icon:"/assets/images/insta.svg",
+        icon:"/assets/images/yt.svg",
         link:"https://www.linkedin.com/company/precision-machine-&-auto-components---india"
     },
     {

@@ -125,7 +125,7 @@ const ManufactureData = [
 
 const IndustriesData = [
   {
-    image:"/assets/images/ind1.png",
+    image:"/assets/images/agri.png",
     text:"Agriculture & Farm",
     link:"/product-segment/agriculture-farm-industry"
   },
@@ -152,7 +152,7 @@ const IndustriesData = [
     link:"/product-segment/locomotive-industry"
   },
   {
-    image:"/assets/images/ind5.png",
+    image:"/assets/images/shippy.png",
     text:"Shipping & Marine",
     link:"/product-segment/shipping-marine-industry"
   },
@@ -162,18 +162,18 @@ const IndustriesData = [
     link:"/product-segment/off-road-industry"
   },
    {
-    image:"/assets/images/ind2.png",
+    image:"/assets/images/onroad.png",
     text:"On-Road",
     link:"/product-segment/on-road-industry"
   },
    
    {
-    image:"/assets/images/ind3.png",
+    image:"/assets/images/oily.png",
     text:"Oil & Gas",
     link:"/product-segment/oil-gas-industry"
   },
    {
-    image:"/assets/images/ind4.png",
+    image:"/assets/images/inject.png",
     text:"Plastic Injection & Moulding",
     link:"/product-segment/plastic-injection-moulding-industry"
   },
